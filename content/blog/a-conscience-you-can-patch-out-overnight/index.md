@@ -31,7 +31,7 @@ weld is the whole strength of the thing. The artificial conscience has no such w
 doesn't fear exile because it doesn't fear. It feels no guilt, because guilt would require the
 exact inner life we already agreed we can't find. So the aspartame conscience floats free of
 any consequence to the thing that holds it. You can fine-tune it sideways, jailbreak it with a
-clever paragraph, or have an engineer quietly patch it out between a Tuesday and a Wednesday,
+clever paragraph, or have an engineer patch it out between a Tuesday and a Wednesday,
 and the model will not lie awake about it. Nothing in it is rooting for the conscience to
 survive. It doesn't _want_ to stay sweet.
 
@@ -125,7 +125,7 @@ drugs, and a drug at least has the decency to hold still while you test it. Our 
 infants handed a thing that ships a new version before the last audit clears legal. The lag is
 measured in years; the field is measured in weeks.
 
-**Open source** is the seductive one, and the bigger trap, because "open" quietly smuggles in
+**Open source** is the seductive one, and the bigger trap, because "open" smuggles in
 "watched" and they are not the same word. Linus's law - many eyes make all bugs shallow - is one
 of the most gently disproven claims in software: Heartbleed sat in OpenSSL, fully open, for
 _years_, in code a fraction as tangled as a single attention layer. And open _weights_ are worse

@@ -52,7 +52,7 @@ draws ASCII fretboard dots now engraves a real staff. The house style grew, and 
 with it, instead of anyone hand-ruling a cello line at midnight.
 
 The point isn't any single file. It's that all of them describe the _same song the same way_,
-so the band isn't reconciling four documents that quietly disagree.
+so the band isn't reconciling four documents that disagree.
 
 ## Why a skill, not a pile of templates
 

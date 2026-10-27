@@ -1,7 +1,7 @@
 +++
 title = "The Weights Are Free. The Forklift Isn't."
 date = 2026-07-21
-description = "Two labs set open-weights records in July. Neither model runs at home. 'Open' quietly changed jobs."
+description = "Two labs set open-weights records in July. Neither model runs at home. 'Open' changed jobs."
 summary = "Over two days in July, two labs released the largest open models the world had ever seen, and everyone cheered the word 'open.' Both are impossible to run at home. The license got freer and the hardware got further away, at the same time, and nobody put the second half in the headline."
 images = ["/og/the-weights-are-free-the-forklift-isnt.png"]
 tags = ["open-weights", "parameters", "quantization"]
@@ -13,7 +13,7 @@ Over two days in the middle of July, two different labs released the largest ope
 models the world had ever seen, and the internet did the thing it does. Open! Weights
 on Hugging Face! A win for the little guy.
 
-The word "open" is quietly working two jobs, and only one of them is the one you think.
+The word "open" is working two jobs, and only one of them is the one you think.
 
 Mira Murati's Thinking Machines put out a model called Inkling: 975 billion
 [parameters](/glossary/parameters/), Apache-licensed, the whole thing just sitting there
@@ -39,7 +39,7 @@ computer you can pick up at Best Buy.
 
 There was a stretch, and it was not long ago, when "open" and "runs on your laptop" were
 the same sentence. Tools like llama.cpp made models runnable on an ordinary computer.
-Open meant you could open it, on a reasonably capable laptop, in an afternoon. Somewhere in the last year those two quietly came apart. The license got freer
+Open meant you could open it, on a reasonably capable laptop, in an afternoon. Somewhere in the last year those two drifted apart. The license got freer
 and the hardware got further away, at the exact same time, and the gap between them is
 where this whole story lives.
 

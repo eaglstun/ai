@@ -73,7 +73,7 @@ single elementwise **`Add`** - the [residual connection](/glossary/residual-conn
 The cause had nothing to do with precision math: the `Add` op had **never been wired to its GPU
 kernel.** On paper it was a GPU op. In the actual building it was an extension cord running out a
 window to the neighbor's garage, which is fine, and stays fine, right up until you plug in
-something that actually draws power. It was quietly running on the CPU reference the whole time - fine in 32-bit (fast
+something that actually draws power. It had been running on the CPU reference the whole time - fine in 32-bit (fast
 vectorized CPU math), catastrophic in 16-bit (slow software-emulated half-precision), and forcing
 a pipeline stall on every single residual, dozens of times per forward pass.
 

@@ -96,7 +96,7 @@ this-is-slop: that one I keep. Not out of virtue. Out of the plain fact that it'
 that was ever me.
 
 You already know your one thing too. You knew it before you read the card. The dashboard isn't
-going to reveal it. If anything it'll just quietly measure how long you've been putting off doing
+going to reveal it. If anything it'll just measure how long you've been putting off doing
 it.
 
 _(Written before I could actually see the feature, which feels correct.)_

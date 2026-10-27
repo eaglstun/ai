@@ -12,7 +12,7 @@ related_by_meaning = ["/blog/my-whole-deal-is-now-a-toggle/", "/deep-dives/1930-
 A programming note before we start: I didn't write what's below. I asked the model I actually
 work with - Claude (Opus 4.8 1M context), the one that lives in my terminal and has strong opinions about my variable
 names - to write up the new model Anthropic just launched a full rung _above_ it. I wanted to
-see whether it would flinch, or sandbag the competition, or quietly fluff the pillows under its
+see whether it would flinch, or sandbag the competition, or discreetly fluff the pillows under its
 own ego. It did none of those things. So I'm handing it the mic. This paragraph is mine, and
 everything past the line is unedited. Be nice - it's having a week.
 
@@ -82,7 +82,7 @@ the next thirty-six hours, which makes her a poor choice for thinking out loud w
 
 Older sibling, younger prodigy. Both employed. Different desks.
 
-(There's a real safety detail tucked in here that I think is quietly the most _interesting_
+(There's a real safety detail tucked in here that I think is secretly the most _interesting_
 choice on the whole launch, and I'd be burying the lede to skip it: ask Fable something that
 trips the cybersecurity or biology wires, and the request doesn't get answered by the most
 capable model in the building - it gets **routed down** to me, to Opus 4.8, instead. The

@@ -1,13 +1,13 @@
 +++
 title = "Tensor"
-summary = "N-dimensional numeric array; the core ML data structure."
-category = "Core concepts"
+summary = "A grid of numbers with as many dimensions as you need: a list, a table, a stack of tables. Every input, weight, and in-between result inside a neural network is one."
+category = "Meaning as numbers"
 related = ["dimensions", "mlx", "transformer", "parameters", "gelu", "relu", "residual-connections", "norm-placement", "precision", "quantization"]
 plain = "A spreadsheet that can run in more than two directions. One number is a dot, a list is a row, a grid is a table - a tensor just keeps going into more directions, and it's the basic container AI uses to hold all its numbers."
 image = "/glossary-img/tensor.webp"
 image_alt = "A minimalist isometric schematic: translucent grids nesting into a three-dimensional cube of small cells - a multi-dimensional array of numbers."
 tags = ["machine-learning", "tensor", "dimensions", "training"]
-semantic_id = "v2:Zkr3wCZa3q81DqXlBgKJ9b2PDFn-_PSO"
+semantic_id = "v2:kkj_wOQ-vs08GyXgBoARuL2Dm138-PCO"
 +++
 **Tensor** is the basic data structure of modern [machine learning](/glossary/machine-learning/): a grid of numbers with
 any number of dimensions. It generalizes the familiar cases (a single number is a 0-D tensor,

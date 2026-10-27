@@ -73,7 +73,7 @@ weather, compliments, answered briefly and for real.
 Twenty-four of those rows, written naturally, came out as terse agreements. `It is.` `It
 was.` `They do that.` `It wasn't.`
 
-Which quietly made "agree in three words" the single most common _shape_ in the entire
+Which, without anyone deciding it, made "agree in three words" the single most common _shape_ in the entire
 corpus. And a three-word agreement is surface-identical to a three-word compliance. So it
 crossed the category line and landed on anything short and yes/no shaped:
 

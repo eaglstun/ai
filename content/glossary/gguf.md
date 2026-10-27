@@ -1,13 +1,13 @@
 +++
 title = "GGUF"
-summary = "llama.cpp's single-file format for quantized local LLMs."
+summary = "A single-file format for running shrunken (quantized) language models on your own computer. One file holds the weights, the tokenizer, and the instructions for using them."
 category = "Local inference & formats"
-related = ["mlx", "ggml", "parameters", "rss-sampler", "precision", "quantization", "qwen", "temperature", "open-weights", "checkpoint"]
+related = ["mlx", "ggml", "parameters", "rss-sampler", "precision", "quantization", "qwen", "temperature", "open-weights", "checkpoint", "inference"]
 plain = "Zipping a model down to fit. AI models are huge; this is like saving a giant photo as a JPEG - one tidy compressed file, shrunk enough to run smoothly on a normal laptop instead of a data-center server."
 image = "/glossary-img/gguf.webp"
 image_alt = "A 1970s airbrushed sci-fi scene: a giant robot crouches while three technicians pack it into an old leather suitcase - a huge model squeezed into one portable file."
 tags = ["gguf", "local-inference", "quantization"]
-semantic_id = "v2:DX8uSKtwibuyUyylslIHDbXDrXC4bP1-"
+semantic_id = "v2:oHj_yqn1ltvyyyjlsnIeDf3w7MA_aPXZ"
 +++
 **GGUF** (GPT-Generated Unified Format) is a single-file format from the
 [llama.cpp](https://github.com/ggml-org/llama.cpp) project for sharing and running quantized

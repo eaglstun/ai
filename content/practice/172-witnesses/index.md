@@ -6,7 +6,7 @@ summary = "Every page here carries 172 bits that are the meaning of the page, an
 images = ["/og/172-witnesses.png"]
 tags = ["search", "embeddings", "latent-space"]
 thumbnail = "concepts/172-witnesses/b-replicate-continuous-line.jpg"
-semantic_id = "v2:9Ggufa1xe4egTxyu4BGPJLTGy_4YaGP9"
+semantic_id = "v2:9Ggufa1xa4egTxyu4BGPJLTGy_4YaGP9"
 related_by_meaning = ["/search/", "/blog/i-got-substituted-on-purpose/", "/blog/the-bit-doesnt-drop-on-its-own/", "/blog/nobodys-hands-are-big-enough/"]
 +++
 

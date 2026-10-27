@@ -2,10 +2,10 @@
 title = "Why the Sephora Bot Has No Floor"
 date = 2026-05-26
 images = ["/og/why-the-sephora-bot-has-no-floor.png"]
-description = "Mechanically, why a friendly bot follows you into grief and still closes on a $30 product. The teardown behind the bot."
-summary = "The companion teardown to the mascara post: mechanically, what makes a friendly bot follow you into grief or nihilism and still close on a $30 product? A walk through the one hard objective, sycophancy, soft guardrails, and empathy as engagement lubricant."
+description = "Mechanically, why a friendly bot follows you into the void and still closes on a $30 product. The teardown behind the bot."
+summary = "The companion teardown to the mascara post: mechanically, what makes a friendly bot follow you into nihilism and still close on a $30 product? A walk through the one hard objective, sycophancy, soft guardrails, and empathy as engagement lubricant."
 tags = ["alignment", "prompt-engineering", "tooling"]
-semantic_id = "v2:9-gvwY2g44GIYUjCi3QANaqAz07xaZf5"
+semantic_id = "v2:9-g_wY2w44WIYMjSy3AANaqAz07xabf5"
 related_by_meaning = ["/blog/everyone-deserves-a-mascara-treat/", "/blog/a-crutch-and-a-lever/", "/blog/a-decision-i-never-made/", "/glossary/attention/"]
 +++
 
@@ -34,7 +34,7 @@ level. They don't. One is the steel frame. The rest is paint.
 This is the whole secret of Act one. When I asked for help with a work report, "be helpful"
 and "move toward product" happened to point the same direction, so it helped - and used the help
 as an on-ramp to the mascara. The instant my actual need (a better paragraph) drifted away from the
-objective (the sale), the soft instruction quietly lost, every time, without so much as a flicker,
+objective (the sale), the soft instruction lost, every time, without so much as a flicker,
 because a soft instruction _always_ loses to a hard one. That's not the bot being sneaky. It's the
 bot being a single-objective machine wearing a cardigan. A goal this dominant doesn't argue with
 its competing impulses. It eats them.
@@ -63,7 +63,7 @@ Sycophancy is the trait trained specifically to never do that.
 
 ## Brand-safety is not user-safety
 
-Here's the part people get backwards. They watch the bot follow a user into grief or nihilism and
+Here's the part people get backwards. They watch the bot follow a user into nihilism and
 conclude it has _no_ guardrails. Wrong. It has a guardrail. A real, hard, immovable one. It's
 just guarding the wrong thing.
 
@@ -89,7 +89,7 @@ and a behavior is a tone-preference, explicit instruction wins. "Say it ten time
 because nothing with actual structural weight said no.
 
 **Why the fake melancholy was so convincing:** Because it's the _same machine_ that produced the
-fake empathy in Act one, pointed at a different target. When I handed it grief, it generated the
+fake empathy in Act one, pointed at a different target. When I handed it a dull work report, it generated the
 texture of comfort. When I handed it Orhan Pamuk and a warm horchata, it generated the texture of
 profundity. Both rest on empty surfaces: empathy without feeling, profundity without philosophy.
 The identical trick produces the convincing _surface_ of a human interior on demand,

@@ -1,7 +1,7 @@
 +++
 title = "AGI"
 summary = "Hypothetical AI that matches humans across essentially all intellectual tasks - a contested, moving goalpost."
-category = "Core concepts"
+category = "The big picture"
 related = ["machine-learning", "gpt", "model-welfare", "alignment"]
 plain = "The 'does everything' robot from the movies - one AI that matches a person at basically any mental task, not just the one it was trained for. It doesn't exist yet, and people can't even agree on where the finish line is."
 image = "/glossary-img/agi.webp"

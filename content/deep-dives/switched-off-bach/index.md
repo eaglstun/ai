@@ -189,7 +189,7 @@ During generation the model writes one 20ms frame at a time, and each new frame 
 attend to everything written so far. PyTorch's attention function has a convenient shortcut
 flag, `is_causal`, that means "each position may only look backwards." For a full sequence
 that's exactly right. But when you hand it _one_ new frame and a long history, PyTorch lines
-the mask up from the top-left corner, and "look backwards" quietly becomes "look at the first
+the mask up from the top-left corner, and "look backwards" silently becomes "look at the first
 frame only."
 
 So every new sliver of the song was being composed by something that could only remember the
@@ -295,7 +295,7 @@ audio_write('out', wav[0].cpu(), model.sample_rate,
 ```
 
 Pass `device='mps'` yourself: AudioCraft's default device logic checks for CUDA, finds none,
-and quietly picks the CPU. On the old stack that was accidentally the right default. On the new
+and picks the CPU without mentioning it. On the old stack that was accidentally the right default. On the new
 one it leaves most of the speed on the table. `cfg_coef` is how
 hard the model leans toward your prompt (it runs the prompt and a blank prompt side by side and
 pushes away from the blank one). `duration` tops out around 30 seconds per pass.

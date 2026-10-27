@@ -5,7 +5,7 @@ description = "Four agents interrogated a 9M-parameter talking fish. It doesn't 
 images = ["/og/i-grew-a-language-model-in-a-fishbowl.png"]
 summary = "GuppyLM is a tiny language model trained to talk like a fish. Four agents found that its GPU lost to its CPU, its answers came from a card catalog, and it couldn't copy an unfamiliar word. Then I gave a fish the same size a better tank and squeezed it into 3.6 MB."
 tags = ["transformer", "parameters", "apple-silicon", "tooling"]
-semantic_id = "v2:F2er7K07Tjfw_bjTn3DYHbyARVi1Ke_J"
+semantic_id = "v2:F2Or7K07Trfw_bjbn3DcHbzARVi1aO_J"
 +++
 
 [GuppyLM](https://github.com/arman-bd/guppylm) is a language model that thinks it's a fish.

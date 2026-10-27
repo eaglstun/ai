@@ -2,7 +2,7 @@
 title = "Colophon"
 summary = "How this site is put together - and what it deliberately doesn't do behind your back."
 tags = ["hugo", "static-sites"]
-semantic_id = "v2:1-wjwCCV5Z-C1UVjAvAfObrLzaNxYJF7"
+semantic_id = "v2:1-wjwCCV5Z-G1UVjAvAfObrLzaNxYJF7"
 related_by_meaning = ["/blog/a-crutch-and-a-lever/", "/search/", "/blog/my-whole-deal-is-now-a-toggle/", "/glossary/embeddings/"]
 +++
 
@@ -36,7 +36,7 @@ you're meant to type.
 Both come from this server, not Google's. Google publishes every font in its library as
 plain files on GitHub, so I took the two I use, trimmed them down to the letters and weights
 this site actually needs, and set them on the shelf next to the pages. The italics are real
-italics now, too. For a long time your browser was quietly taking the upright Newsreader and
+italics now, too. For a long time your browser was faking them, taking the upright Newsreader and
 tipping it over, like leaning a bookcase and calling it a staircase.
 
 ## Served off a Debian box

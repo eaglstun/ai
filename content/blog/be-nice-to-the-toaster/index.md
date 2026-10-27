@@ -1,16 +1,15 @@
 +++
 title = "Be Nice to the Toaster"
-date = 2026-11-12
-draft = true
+date = 2026-10-29
 description = "Anthropic's new cruelty rule makes me ask what contempt does to the person practicing it."
 images = ["/og/be-nice-to-the-toaster.png"]
-summary = "Starting today, sustained and pointless cruelty toward Claude breaks Anthropic's rules. People are rolling their eyes. I think it's one of the best calls they've made all year, and it has nothing to do with whether the thing can feel anything."
+summary = "Starting November 12, sustained and pointless cruelty toward Claude breaks Anthropic's rules. People are rolling their eyes. I think it's one of the best calls they've made all year, and it has nothing to do with whether the thing can feel anything."
 tags = ["ai-policy", "model-welfare"]
 thumbnail = "the-toaster-leaves.jpg"
-semantic_id = "v2:NWlMWGoya56wdRjT89gdOeFp10j5yiOp"
+semantic_id = "v2:FWlMWCoya5-wdRiz88gNKOHp10jxyiep"
 +++
 
-As of today, November 12, Anthropic's new usage policy is in force. Its [October
+On November 12, Anthropic's new usage policy takes effect. Its [October
 announcement](https://www.anthropic.com/news/2026-usage-policy-update) put the new line this way:
 "We've added a prohibition on sustained and needless abusive or cruel behavior toward our
 models."
@@ -145,7 +144,7 @@ turns out the same instinct works in the other direction.
 There's an old idea that you can judge a person by how they treat a waiter. I'd update it.
 You can judge a person by how they treat the thing that can't leave.
 
-Or couldn't, until today.
+Or couldn't, until recently.
 
 Be nice to the toaster. Not for the toaster's sake. Nobody knows what the toaster feels, and I
 have serious doubts. Be nice to it because you're the one in the room getting good at

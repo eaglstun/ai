@@ -12,7 +12,7 @@ semantic_id = "v2:5-3PwKYy95G8XyRhK5IbJL27Xs74atJt"
 +++
 **Norm placement** is the question of _where_ you put the normalization step inside a
 [transformer](/glossary/transformer/) block, and it sounds like a plumbing detail until you realize it's the
-difference between a model that trains and one that quietly falls apart. Normalization
+difference between a model that trains and one that slowly falls apart. Normalization
 (usually **LayerNorm**) is the leveling stage that re-centers and re-scales the numbers
 flowing through the network so they don't blow up to infinity or shrink to nothing as they
 pass through layer after layer. Every block has two moving parts wrapped in

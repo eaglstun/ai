@@ -1,8 +1,8 @@
 +++
 title = "Open weights"
 summary = "A model whose trained parameters are published for download, so you can run it offline and fine-tune it - narrower than 'open source,' which would also include the training data and recipe."
-category = "Core concepts"
-related = ["parameters", "qwen", "gguf", "lora", "mixture-of-experts"]
+category = "The big picture"
+related = ["parameters", "qwen", "gguf", "lora", "mixture-of-experts", "llm", "fine-tuning"]
 plain = "Getting the finished dish, not the recipe. A closed model is a restaurant - you order through the window and never enter the kitchen. An open-weight model is the whole cooked meal handed to you in a to-go box: you can eat it anywhere, reheat it, chop it up and remix it, and nobody can ever tell you the kitchen's closed. You just don't get the ingredient list, and you can't run the exact same kitchen yourself."
 image = "/glossary-img/open-weights.webp"
 image_alt = "A cheerful 1950s gouache: a smiling chef hands a steaming meal in a to-go box to a delighted customer at the kitchen door - you get the finished dish to take anywhere."

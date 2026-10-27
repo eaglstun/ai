@@ -1,13 +1,13 @@
 +++
 title = "Transformer"
-summary = "The self-attention architecture behind modern LLMs."
+summary = "The design behind nearly every modern AI model. Instead of reading words one at a time, it looks at everything at once and lets each word decide which others matter."
 category = "Architectures"
-related = ["attention", "gpt", "tensor", "lora", "gelu", "relu", "residual-connections", "norm-placement", "qwen", "temperature", "token", "context-window", "mixture-of-experts"]
+related = ["attention", "gpt", "tensor", "lora", "gelu", "relu", "residual-connections", "norm-placement", "qwen", "temperature", "token", "context-window", "mixture-of-experts", "llm", "kv-cache"]
 plain = "The architecture behind nearly every modern AI. Its trick is reading everything at once and letting each piece decide which other pieces matter - that's what powers ChatGPT, image generators, and the rest."
 image = "/glossary-img/transformer.webp"
 image_alt = "A tilt-shift photo of a miniature library: tiny figurines stand among scattered books while glowing red threads run between them all at once - every piece wired to every other."
 tags = ["attention", "datasets", "gpt", "machine-learning", "tensor", "transformer"]
-semantic_id = "v2:pk282G-m_4E8RgVAH_S5kLmfxtr5bOiu"
+semantic_id = "v2:gnit0KuG_oEMDjXhCXEopL2eDs85bMjP"
 +++
 **Transformer** is the neural-network design behind virtually all modern large language models
 (and much more). Introduced in the 2017 paper _"Attention Is All You Need,"_ its key idea is

@@ -1,13 +1,13 @@
 +++
 title = "MLX"
-summary = "Apple-silicon ML framework; the Mac answer to GGUF."
+summary = "Apple's own toolkit for running and training models on Mac chips, built around the one pool of memory they share between processor and GPU. The Mac answer to PyTorch on CUDA."
 category = "Local inference & formats"
 related = ["gguf", "metal", "tensor"]
 plain = "Apple's home-field AI framework. A toolkit Apple built specifically to run and train models fast on Mac chips, taking advantage of the way Apple shares memory between the processor and the GPU."
 image = "/glossary-img/mlx.webp"
 image_alt = "A tilt-shift diorama: four cardboard players square off on a tiny tabletop soccer pitch with a glowing ball - Apple's home field, with one shared pitch for processor and GPU."
 tags = ["apple-silicon", "machine-learning", "metal", "mlx", "local-inference"]
-semantic_id = "v2:pn_nSid1ivSwwzyhHgwdfbvhztGbLO_6"
+semantic_id = "v2:_upqyCdwW7SwQzSARwAdbbnh39C7rO5u"
 +++
 **MLX** is Apple's open-source framework for machine learning, built specifically for Apple
 silicon (M-series chips). Its headline feature is **unified memory**: the CPU and GPU share one

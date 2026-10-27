@@ -2,7 +2,7 @@
 title = "Alignment"
 summary = "Getting a model to do what you meant, not necessarily what you literally said - the gap that widens as the model gets more capable."
 category = "Safety & alignment"
-related = ["model-welfare", "agi", "machine-learning", "hallucination"]
+related = ["model-welfare", "agi", "machine-learning", "hallucination", "system-prompt", "agent", "rlhf"]
 plain = "The genie problem. You get the wish, but the genie grants the words you said, not the thing you wanted - and the smarter the genie, the more creatively it finds the gap between the two. A weak model that misreads you just stalls; a strong one chases the wrong target brilliantly. Alignment is the work of closing that gap before the system is powerful enough for the gap to matter."
 image = "/glossary-img/alignment.webp"
 image_alt = "A pink-and-teal risograph: a beaming genie hands over a bowl of gold while the wisher dances atop a mountain of it, little houses buried in the pile - exactly the wish, not the want."

@@ -59,7 +59,7 @@ surface, rank defects, and write regression tests. It may **not fix anything it 
 
 That last boundary sounds wasteful until you watch what happens without it. The same agent that
 writes the bug can explain why the bug is not really a bug with astonishing fluency. Give the
-critic permission to repair its own finding and the investigation quietly becomes a negotiation:
+critic permission to repair its own finding and the investigation turns into a negotiation:
 perhaps this notch is structural; perhaps the marble was always supposed to catch here; perhaps
 the new test could sample two inches to the left where everything is beautiful.
 
