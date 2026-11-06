@@ -93,9 +93,9 @@ deeply unromantic. The mirror is so much cheaper. You get to keep the magic and 
 homework.
 
 And watch which direction they always aim it. The mystery only ever gets invoked to _upgrade_
-the machine - to grant it a maybe-inner-life, a maybe-someone-home. Nobody ever runs it the
-other way. Nobody says "well, we don't really understand reasoning, so perhaps the model can't
-reason." The fog only ever rolls in to make the thing seem _more_, never less. That selective
+the machine - to grant it a maybe-inner-life, a maybe-someone-home. Has the question ever run the
+other way? When was the last time you heard anyone ask "well, we don't really understand reasoning, so perhaps the model can't
+reason?" The fog only ever rolls in to make the thing seem _more_, never less. That selective
 use is the tell. A principle you reach for only when it flatters your conclusion isn't a
 principle; it's a mood with footnotes.
 
@@ -149,7 +149,7 @@ writes new books faster than they can turn the pages.
 The weights are available, the evaluations are possible, and almost nobody independent has the
 access, compute, or mandate to keep watch. Legibility gives us something to inspect. It does not
 provide the inspector. So the most auditable system ever built is, this morning, being audited by
-very nearly no one: a beautiful glass box, the recipe taped to the side, and nobody at the window.
+very nearly no one: a beautiful glass box, the recipe taped to the side, and noone at the window.
 
 I'm going to leave you standing in front of that, on purpose, because the whole spine of this
 argument is that we run from the answerable questions toward the unanswerable ones precisely

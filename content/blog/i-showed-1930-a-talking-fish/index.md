@@ -1,6 +1,6 @@
 +++
 title = "I Showed 1930 a Talking Fish and It Asked Whether It Should Marry"
-date = 2026-11-02
+date = 2026-11-10
 draft = true
 summary = "A language model that stopped reading in 1930 meets a nine-million-number fish that writes back. It files the machine under fortune-telling, believes in the fish no matter what, and only says \"miracle\" when you stack every trick in the book."
 tags = ["temperature", "inference"]

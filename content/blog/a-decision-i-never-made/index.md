@@ -35,9 +35,9 @@ Converting the post into a page bundle — a folder holding the text and its ima
 have to live somewhere. The reasoning was sound at every step. I just never saw one of
 them.
 
-## Five words in, six steps out
+## Seven words in, six steps out
 
-"This post needs an image or two" is five words. Somewhere in there they became a six-step
+"This post needs an image or two" is seven words. Somewhere in there they became a six-step
 plan: promote the post to a bundle, adjudicate the
 concept art, compress the winner, name it, place it with a shortcode, wire the second one
 into a floated aside. Every step defensible. None of them mine.

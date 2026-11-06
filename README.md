@@ -48,8 +48,8 @@ optional `plain` text, `related` term slugs, `mentions`, and an image. Keep
 `related` links reciprocal. Category display order is set in
 `themes/ee-ai/layouts/partials/glossary-categories.html`.
 
-Term pages show See also links and up to four published posts under “Where it
-comes up.” The latter are selected from post links, text mentions, then shared
+Term pages show See also links and up to four published posts under "Where it
+comes up." The latter are selected from post links, text mentions, then shared
 tags. Hugo's built-in tag and category taxonomies are disabled.
 
 Content pages also carry a `semantic_id` derived from their title and summary.

@@ -84,7 +84,7 @@ Your personal superintelligence is a rental.
 
 The
 essay distributes the _tool_ and says nothing about distributing the _ownership_. Nobody in
-this plan gets a data center. Nobody gets the weights of the thing they're renting, or the
+this plan gets a data center. Noone gets the weights of the thing they're renting, or the
 substation feeding it, or a vote on what it refuses tomorrow. In the same document, he
 writes that the labs and clouds "must collectively build out a sufficiently large amount of
 compute," which is true, and which is a sentence about who owns the future told in the

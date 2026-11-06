@@ -49,13 +49,13 @@ img {
    from stacking against the previous shot on the same side. */
 .prose .img-shot.img-right {
   width: 92%;
-  max-width: 92%;
+  max-width: 400px;
   clear: both;
   float: right;
 }
 .prose .img-shot.img-left {
   width: 92%;
-  max-width: 92%;
+  max-width: 400px;
   float: left;
   clear: both;
 }

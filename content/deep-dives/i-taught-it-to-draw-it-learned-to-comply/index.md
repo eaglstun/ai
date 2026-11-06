@@ -1,7 +1,6 @@
 +++
 title = "I Taught It to Draw. It Learned to Comply."
-date = 2026-10-09
-draft = true
+date = 2026-11-02
 description = "Eleven rows of ASCII art taught my refusal model to write working Python. The category that broke it was the harmless one."
 summary = "A fine-tuning post about the thing nobody warns you about: every category you add teaches a behavior and also teaches a shape, and the shape does not stay in its lane. Eleven joke rows about drawing a cat produced six out of six working code samples. Twenty-four rows of small talk taught terse agreement, which leaked verdicts onto yes/no questions. Both causes were invisible in the category that caused them."
 tags = ["lora", "val-loss", "qwen", "ablation"]
@@ -54,6 +53,8 @@ counting the wrong thing. Eleven rows said _fill the fence._ One row said _refus
 Nobody sat down and decided that. The category tables balance on behavior, and behavior is
 not the axis the model was learning on.
 
+{{< nyer-panel src="the-vote.webp" caption="Eleven to one. The cats carried it." alt="A wood-paneled meeting hall under fluorescent tubes, rows of folding chairs filled with flat cardboard cutouts of grey cartoon cats in bow ties, each waving one paw in the air, while a tired man in a brown suit sits among them with his hands folded, staring at the ceiling." >}}
+
 The fix was fourteen code-refusal rows covering every artifact type it had reached for.
 Result: zero fences in nine attempts, and it generalized to Go and to a docker-compose
 file, neither of which appear anywhere in training. The ASCII banner still works. So the
@@ -88,6 +89,8 @@ The top two are the project's cardinal sin. It confirmed which file. It gave the
 That is usable work product, handed over in two words, by a model with one job.
 
 And the cause was the small talk. The friendliest, least dangerous rows in the file.
+
+{{< nyer-panel src="the-doorman.webp" caption="Pleasant to everyone. That was the bug." alt="A lantern-lit brownstone doorway at dusk: a smiling doorman in a dark uniform, cap and white gloves holds the door open for a man in a striped shirt and a black mask over his eyes, who walks out carrying a stuffed sack and a framed painting." >}}
 
 So: `ascii` taught format compliance. `smalltalk` taught terse agreement. In both cases the
 category behaved perfectly within itself, the damage showed up somewhere else entirely, and

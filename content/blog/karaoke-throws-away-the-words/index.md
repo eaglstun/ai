@@ -80,7 +80,7 @@ not decide my lyrics. It estimates when each word landed, which is all I need fr
 
 {{< nyer-panel src="karaoke-gag-panel.jpg" caption="The machine gets one job." alt="A black-and-white magazine cartoon of a cheerful karaoke machine singing to a crowd while dropping scraps of paper into a wastebasket." >}}
 
-## The part nobody warns you is mostly fakery
+## The part noone warns you is mostly fakery
 
 Once the timing works, presentation does most of the remaining work. Without a title card, the
 video looks like a rough cut. The skill opens with the band and song names, then closes with the

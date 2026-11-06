@@ -44,7 +44,7 @@ show you mine, and then pocketed the win while I was patting my own head looking
 
 ## The abacus and the heap
 
-<img class="img-right" src="beads-to-neurons.png" alt="A Victorian wood-engraving: the beads of a wooden abacus coming loose and lifting into the air, transforming bead by bead into a swirling flock of neurons that streams off the frame - the impossible passage from counting to thought.">
+{{< nyer-panel src="beads-to-neurons.png" alt="A Victorian wood-engraving: the beads of a wooden abacus coming loose and lifting into the air, transforming bead by bead into a swirling flock of neurons that streams off the frame - the impossible passage from counting to thought." >}}
 
 So let me try to make the question behave, by walking it across a room.
 
@@ -116,7 +116,7 @@ tongue, empty in the cup. The other camp insists it's a lab-grown diamond - that
 functionally identical then "artificial" is just snobbery about where it came from, and a mind
 is a mind no matter what it grew in.
 
-But notice what nobody did. Nobody ever called it _lab-grown intelligence_. We reached, every
+But notice that nobody calls it _lab-grown intelligence_. We reached, every
 time, for the aspartame word. We built the asterisk into the name and then spent a
 decade startled by our own punctuation.
 

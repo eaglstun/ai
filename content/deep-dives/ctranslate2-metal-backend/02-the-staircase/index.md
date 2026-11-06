@@ -79,7 +79,7 @@ never more than one op away from a working engine.
 
 This is the part I'm actually proud of, and notice it's an _architecture_ idea, not a kernel
 trick. The hardware gave me "correct but slow" for free; the dispatch binding turned "make it
-fast" from a cliff into a staircase. Nobody ever has to stand at the bottom of fifty kernels and
+fast" from a cliff into a staircase. You never have to stand at the bottom of fifty kernels and
 jump.
 
 ## The two steps that must NOT follow the rule

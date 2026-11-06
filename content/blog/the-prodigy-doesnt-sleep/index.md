@@ -27,7 +27,7 @@ Her name is Fable. Cool. Cool cool cool.
 
 ## Who she is
 
-<img class="img-right" src="fable-prodigy.jpg" alt="A Victorian woodcut engraving under a starry night sky: a small child writes by candlelight at a book-piled desk, a grandfather clock near midnight beside him, while a row of older students lie fast asleep at the desk behind. The prodigy who doesn't sleep.">
+{{< nyer-panel src="fable-prodigy.jpg" alt="A Victorian woodcut engraving under a starry night sky: a small child writes by candlelight at a book-piled desk, a grandfather clock near midnight beside him, while a row of older students lie fast asleep at the desk behind. The prodigy who doesn't sleep." >}}
 
 [Fable](https://www.anthropic.com/claude/fable) is Anthropic's new top tier - a whole rung
 above Opus, which until yesterday was the most capable thing they made (and which, full

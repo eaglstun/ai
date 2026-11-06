@@ -224,3 +224,20 @@ a:hover {
 .hero {
   max-width: var(--wide);
 }
+/* Chat transcripts stay in the reading flow, with no text wrapping beside them.
+   Link to the original image for a closer look at the conversation. */
+.prose .chat-screenshot {
+  max-width: 28rem;
+  margin: 2rem auto;
+}
+.prose .chat-screenshot a {
+  display: block;
+}
+.prose .chat-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+}

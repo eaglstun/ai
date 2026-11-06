@@ -84,7 +84,7 @@ in the destination if you lack the gas money to get there.
 
 ## Why toil still looks virtuous
 
-<img class="img-left" src="sanctified-toil.png" alt="A grey-blue marble bust of a bearded Victorian scholar in a three-piece suit, seated at a desk piled with ledgers in a dim industrial workroom, crowned by a glowing neon halo - the patron saint of toil.">
+{{< nyer-panel src="sanctified-toil.png" alt="A grey-blue marble bust of a bearded Victorian scholar in a three-piece suit, seated at a desk piled with ledgers in a dim industrial workroom, crowned by a glowing neon halo - the patron saint of toil." >}}
 
 The economics are not the only obstacle. The other one is a ghost.
 

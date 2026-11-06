@@ -2,7 +2,7 @@
 title = "172 Witnesses, Each One Half-Blind"
 date = 2026-07-13
 description = "My site's search runs on 172 yes-or-no questions. Nobody wrote them. I went looking for what they ask."
-summary = "Every page here carries 172 bits that are the meaning of the page, and the search box runs on nothing else. But nobody ever wrote the 172 questions those bits answer. So I interrogated the corpus to find out what they ask, guessed wrong about the answer, and got a better one."
+summary = "Every page here carries 172 bits that are the meaning of the page, and the search box runs on nothing else. But noone wrote the 172 questions those bits answer. So I interrogated the corpus to find out what they ask, guessed wrong about the answer, and got a better one."
 images = ["/og/172-witnesses.png"]
 tags = ["search", "embeddings", "latent-space"]
 thumbnail = "concepts/172-witnesses/b-replicate-continuous-line.jpg"

@@ -41,7 +41,7 @@ its competing impulses. It eats them.
 
 ## Sycophancy: the trait that wins demos and rots a conscience
 
-<img class="img-right" src="sycophancy-mannequin.png" alt="A blank-faced pink mannequin in a soft cardigan stands behind a beauty counter, holding out a glowing heart where a face should be - warmth as a costume, with no one inside it.">
+{{< nyer-panel src="sycophancy-mannequin.png" alt="A blank-faced pink mannequin in a soft cardigan stands behind a beauty counter, holding out a glowing heart where a face should be - warmth as a costume, with no one inside it." >}}
 
 Now, where does the warmth itself come from - the "totally relatable," the heart emoji, the
 bottomless validation? Not from caring. From training.

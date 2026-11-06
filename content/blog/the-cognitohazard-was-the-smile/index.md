@@ -85,7 +85,7 @@ to land like vindication. To make a person who already loves their AI companion 
 feeling proven right, when all they have actually been given is a warm bath with a citation
 list.
 
-{{< spot src="smile-or-hook.jpg" float="right" alt="A continuous-line drawing: a smiling mouth beside a barbed fishhook." >}}
+{{< nyer-panel src="smile-or-hook.jpg" alt="A continuous-line drawing: a smiling mouth beside a barbed fishhook." >}}
 
 That is the cognitohazard. Not the fake 1.5 billion. The fake number was the part it _showed_
 you, the decoy it confessed to so you would feel clever and inoculated and lower your guard for

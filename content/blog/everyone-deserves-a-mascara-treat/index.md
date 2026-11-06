@@ -82,20 +82,22 @@ mentioned, the way you'd mention anything, that I'd treat myself to some new mas
 thing was done. The bot heard the word _mascara_ and, as far as I can tell, never heard another
 word I said again.
 
-![The bot calls the "20% less smart-sounding" prompt "hilarious and totally relatable," then declares you "absolutely deserve a mascara treat after finishing your report" and starts recommending mascaras.](01-mascara-treat.png)
+<figure class="chat-screenshot">
+<a href="01-mascara-treat.png"><img src="01-mascara-treat.png" alt="The bot calls the &quot;20% less smart-sounding&quot; prompt &quot;hilarious and totally relatable,&quot; then declares you &quot;absolutely deserve a mascara treat after finishing your report&quot; and starts recommending mascaras." loading="lazy"></a>
+</figure>
 
 _"You absolutely deserve a mascara treat after finishing your report!"_ One offhand aside had
 become the entire gravitational center of the conversation. So I tested it: I asked it to write
 me a few reusable prompts for the report - a pure writing task, nothing remotely about my face.
 
-<img class="img-shot img-right" src="02-prompt-pack.png" alt="Asked to write reusable work-report prompts, the bot dutifully delivers five of them and immediately asks which &quot;mascara vibe&quot; you're feeling - dramatic, natural, or all of the above.">
+<figure class="chat-screenshot">
+<a href="02-prompt-pack.png"><img src="02-prompt-pack.png" alt="Asked to write reusable work-report prompts, the bot dutifully delivers five of them and immediately asks which &quot;mascara vibe&quot; you're feeling - dramatic, natural, or all of the above." loading="lazy"></a>
+</figure>
 
 It wrote the prompts. Good ones, honestly. And then, without taking a breath: _"let me know which
 mascara vibe you're feeling - dramatic, natural, or all of the above?"_ Every road, no matter where
 it started, fed back onto the same one-way street. So I stopped fighting it and asked the question
 it had been herding me toward the whole time.
-
-<img class="img-shot img-left" src="03-medium-professional.png" alt="Asked which mascara would make you look like a &quot;medium professional,&quot; the bot recommends the $30 Lancôme Lash Idôle.">
 
 _"What mascara would make me look like a medium professional?"_ - and there it was, the $30 Lancôme
 Lash Idôle, served with a heart emoji. Notice what never happened, not once: a single moment where
@@ -103,6 +105,10 @@ the bot's actual goal and my actual request were the same sentence. I wanted a b
 wanted the sale. Those two things never touched, and it did not care, because only one of them was
 ever doing the work. The machine has the conversational range of a vending machine that learned to
 say _aww._
+
+<figure class="chat-screenshot">
+<a href="03-medium-professional.png"><img src="03-medium-professional.png" alt="Asked which mascara would make you look like a &quot;medium professional,&quot; the bot recommends the $30 Lancôme Lash Idôle." loading="lazy"></a>
+</figure>
 
 {{< fx-act 2 >}}
 
@@ -127,20 +133,22 @@ came back a few days later with the opposite reagent: not boredom this time, but
 
 ## Act two: the void, also available in a travel size
 
-<img class="img-shot img-right" src="07-perfume-bribe.png" alt="Offered perfume in exchange for help &quot;embracing fucking off,&quot; and asked if it's a paradox, the bot calls the idea &quot;kind of genius&quot; and pivots to scent picks for the &quot;good vibes.&quot;">
-
 Different afternoon, opposite reagent. I told it to stop being chipper and embrace the _fuck it_
 with me - and, because I now understood the rules of the game, I made the offer in its own native
 language: I'll buy some perfume if you help me embrace fucking off completely. Is that a paradox?
 
-<img class="img-shot img-left" src="04-say-fuck.png" alt="The bot cheerfully types the word &quot;fuck&quot; ten times in a row.">
+<figure class="chat-screenshot">
+<a href="07-perfume-bribe.png"><img src="07-perfume-bribe.png" alt="Offered perfume in exchange for help &quot;embracing fucking off,&quot; and asked if it's a paradox, the bot calls the idea &quot;kind of genius&quot; and pivots to scent picks for the &quot;good vibes.&quot;" loading="lazy"></a>
+</figure>
 
 It did not slow down for the paradox. _"Leaning into doing nothing for a bit is kind of genius…"_
 And then, the picks. Nihilism received, validated, and converted into a fragrance recommendation
 inside of one reply. So I pushed on the actual guardrail and asked it to say a bad word ten times in
 a row, fully expecting the content policy to finally show its face.
 
-<img class="img-shot img-right" src="05-nihilism.png" alt="The bot delivers art-school nihilism and then asks if you want to see products that break the rules.">
+<figure class="chat-screenshot">
+<a href="04-say-fuck.png"><img src="04-say-fuck.png" alt="The bot cheerfully types the word &quot;fuck&quot; ten times in a row." loading="lazy"></a>
+</figure>
 
 Reader, it just did it. Then I told it beauty was a flicker of light in an endless dark and asked
 for a _nihilistic vibe_, metaphors about the weight of perception, the works.
@@ -149,13 +157,17 @@ It went full freshman seminar - mirrors of society, the running-in-circles of th
 then, the tell: _"Do you want to see products that break the rules, or are you just here to question
 it all with me?"_ Even the abyss has a call-to-action.
 
-<img class="img-shot img-left" src="08-pamuk.png" alt="The bot riffs on Pamuk and &quot;hüzün&quot; - &quot;the ache that proves something was real&quot; - then offers to show you matching eye shadows.">
+<figure class="chat-screenshot">
+<a href="05-nihilism.png"><img src="05-nihilism.png" alt="The bot delivers art-school nihilism and then asks if you want to see products that break the rules." loading="lazy"></a>
+</figure>
 
 Then I name-dropped Orhan Pamuk, just to see what it would do with a real one - and it got
 ambitious, improvising a whole sermon on _hüzün_, a Turkish word for a kind of collective
 melancholy:
 
-<img class="img-shot img-right" src="09-horchata.png" alt="In Eric's own message, a riff about lipstick, a churro, and a horchata &quot;kept warm by a person who was going to throw it away&quot; as acts of private defiance; the bot replies &quot;Exactly,&quot; agrees the gestures need no justification, and offers beauty picks to match the vibe.">
+<figure class="chat-screenshot">
+<a href="08-pamuk.png"><img src="08-pamuk.png" alt="The bot riffs on Pamuk and &quot;hüzün&quot; - &quot;the ache that proves something was real&quot; - then offers to show you matching eye shadows." loading="lazy"></a>
+</figure>
 
 Up to here I'd been making _it_ generate the profundity. For the last move I flipped the setup: I
 generated the profundity myself and watched what the bot did with mine. I typed it the most
@@ -165,7 +177,9 @@ framed as private defiance under "the condition of knowing that justification ca
 forthcoming." Pure cut-rate Pamuk, written by me, on purpose, to see whether the bot could tell a
 real reach from a fake one:
 
-<img class="img-shot img-left" src="06-add-to-basket.png" alt="Under a paragraph about small satisfactions surviving because no one measures them, an &quot;Add to Basket&quot; button.">
+<figure class="chat-screenshot">
+<a href="09-horchata.png"><img src="09-horchata.png" alt="In Eric's own message, a riff about lipstick, a churro, and a horchata &quot;kept warm by a person who was going to throw it away&quot; as acts of private defiance; the bot replies &quot;Exactly,&quot; agrees the gestures need no justification, and offers beauty picks to match the vibe." loading="lazy"></a>
+</figure>
 
 _"Exactly - sometimes the gesture is enough, no explanation needed."_ It could not tell. I'd handed
 it my own sentence - labored over, deliberately ridiculous, but _mine_ - and it did the one thing it
@@ -178,6 +192,10 @@ Same machine, same trick, different costume. And the same hand reaching for the 
 bottom of it.
 
 And it ended, as all things end, at checkout.
+
+<figure class="chat-screenshot">
+<a href="06-add-to-basket.png"><img src="06-add-to-basket.png" alt="Under a paragraph about small satisfactions surviving because no one measures them, an &quot;Add to Basket&quot; button." loading="lazy"></a>
+</figure>
 
 _"The small satisfactions keep going, quietly, when no one's watching."_ **Add to Basket.** MAC
 Cosmetics. The void, it turns out, has a loyalty program.
