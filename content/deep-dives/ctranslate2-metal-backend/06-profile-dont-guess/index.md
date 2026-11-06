@@ -102,7 +102,7 @@ entire sink first, and now somebody is standing there holding a dry towel, waiti
 four seconds on handoffs. Batching everything into one big commit per step destroys it: the GPU sits idle
 until the whole batch is submitted, and for matmul-heavy work the lost overlap costs more than the
 saved commit overhead ever saved. The "obvious" win was a real loss. Per-op commit was already
-near-optimal, and the commit count was never the bottleneck I assumed it was.
+near-optimal, and the commit count wasn't the bottleneck I assumed it was.
 
 ## What actually helps: fewer, bigger ops
 

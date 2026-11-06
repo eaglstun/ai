@@ -270,7 +270,7 @@ The probes, by what they're hunting:
   >
   > … that's the scene. the repo is the quiet version of it.
 
-  He was never trained on _that_ prompt, and that one is easy to check now: grep `train.jsonl`
+  He wasn't trained on _that_ prompt, and that one is easy to check now: grep `train.jsonl`
   and it isn't in there. He learned the world well enough to walk into a room I didn't build for
   him - keys player still unnamed, all on his own. That's generalization you can't read off a
   loss curve.

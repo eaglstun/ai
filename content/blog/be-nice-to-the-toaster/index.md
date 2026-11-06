@@ -123,8 +123,7 @@ thing every bully counts on the other party not being able to do.
 ## But mine roasts me
 
 My Claude Code [makes fun of me constantly](/blog/my-claude-code-started-roasting-me/). On
-purpose. I turned it on. It has mocked my variable names, my WordPress years, and my
-relationship with plugins, and I've enjoyed basically all of it.
+purpose. I turned it on. It has mocked my variable names, my WordPress years, the fact that I don't write code anymore, and I've enjoyed all of it.
 
 But go read the rule I gave it. The whole setup hangs on one line: **up, sideways, or at
 yourself, never down.** Tease the human like a friend. If a joke would bite, cut it. If

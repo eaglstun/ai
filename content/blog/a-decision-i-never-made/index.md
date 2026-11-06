@@ -172,7 +172,7 @@ to me, and that sense is exactly the kind of evidence I would not accept from an
 The experiment that would have settled it is the one I set fire to eleven dollars proving
 nothing about.
 
-The rule I thought I had was never written down anywhere. It lived as an unspoken norm
+The rule I thought I had wasn't written down anywhere. It lived as an unspoken norm
 between me and a piece of software, and unspoken norms are precisely what fails to survive a
 version bump. I had assumed good judgment was a property of the model. It is a property of
 the setup, and the setup was mine to write.

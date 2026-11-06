@@ -121,7 +121,7 @@ everyone to do which half?_ Turns out the answer is priced.
 And scarcity is not a detail here. He says so himself, in the strongest line of the whole
 piece: "No matter how intelligent AI becomes, there will always be a finite amount of
 compute and therefore an opportunity cost for how we use it." Correct. Which means the
-real question was never "who has access to intelligence." It was always "who decides what
+real question isn't "who has access to intelligence." It's "who decides what
 the finite compute gets pointed at," and the answer in this document is: whoever owns it,
 guided by an auction.
 

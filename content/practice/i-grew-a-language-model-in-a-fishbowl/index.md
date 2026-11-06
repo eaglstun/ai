@@ -145,7 +145,7 @@ and it says "i don't know what social media is. i am a dog."
 
 {{< nyer-panel src="dog-in-the-bowl.webp" caption="Same tank. Different animal." alt="A vintage cartoon of a scruffy gray terrier sitting calmly inside a round glass fishbowl full of water on a wooden stool, next to a floating tennis ball and a red castle decoration, staring out as if this is completely normal." >}}
 
-The personality was never in the network. It lives in the generator's sentence lists. The
+The personality isn't in the network. It lives in the generator's sentence lists. The
 network is a router: it decides which pile a question looks like and pulls from it. Swap the
 piles and you swap the animal.
 

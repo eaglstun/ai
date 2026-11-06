@@ -10,10 +10,13 @@ understands how modern AI works, so let's make it legible one term at a time.
 
 - [Hugo](https://gohugo.io/) **extended** v0.161+; no package manager or runtime dependencies
 - Custom theme in `themes/ee-ai/`, with self-hosted Newsreader and Atkinson Hyperlegible Mono
-- Plain CSS in numbered files under `themes/ee-ai/assets/css/parts/`, concatenated by Hugo into one stylesheet
+- SCSS in numbered modules under `themes/ee-ai/assets/scss/parts/`, loaded by `scss/style.scss` and compiled by Hugo with Dart Sass into one stylesheet
 - Vanilla JavaScript for the glossary filter, site search, and page treatments
 
 ## Local development
+
+Install [Dart Sass](https://gohugo.io/functions/css/sass/#dart-sass) on each build machine
+(`brew install sass/sass/sass` on macOS). It must be on `PATH`; Hugo invokes it automatically.
 
 ```bash
 hugo server -D        # http://localhost:1313, including drafts
@@ -32,7 +35,7 @@ content/
   blog/               notes, opinion, ideas
   deep-dives/         mechanism-heavy walkthroughs and series
   search.md           client-side site search
-themes/ee-ai/         layouts, partials, shortcodes, CSS, and JS
+themes/ee-ai/         layouts, partials, shortcodes, SCSS, and JS
 static/               fonts, glossary art, share cards, and standards files
 ```
 

@@ -1,7 +1,17 @@
 {{ define "main" }}
 <section class="prose wrap" style="padding-block: 5rem;">
-  <h1>404 - not in the glossary</h1>
+  <h1>404 - the machine has nothing for you</h1>
   <p>This page doesn't exist, or the latent space ate it.</p>
-  <p><a href="{{ "/" | relURL }}">Back home</a> · <a href="{{ "/glossary" | relURL }}">Browse the glossary</a></p>
+  <figure class="nyer-panel">
+    <img src="{{ "404-robot.webp" | relURL }}" width="1024" height="768" alt="A puzzled tin robot waiter scratches its head while holding an empty serving tray, illustrated in navy and vermilion on cream paper.">
+  </figure>
+  <p>There’s plenty elsewhere: notes on living with AI, things to try, machinery to take apart, and terms explained in plain English.</p>
+  <p><a href="{{ "/search/" | relURL }}">Search the site</a> or <a href="{{ "/" | relURL }}">start at home</a>.</p>
+  <ul>
+    <li><a href="{{ "/blog/" | relURL }}">Blog</a> — notes, opinions, and strange encounters.</li>
+    <li><a href="{{ "/practice/" | relURL }}">Practice</a> — tools and workflows to try yourself.</li>
+    <li><a href="{{ "/deep-dives/" | relURL }}">Deep dives</a> — how the machinery works.</li>
+    <li><a href="{{ "/glossary/" | relURL }}">Glossary</a> — a way through the vocabulary.</li>
+  </ul>
 </section>
 {{ end }}
