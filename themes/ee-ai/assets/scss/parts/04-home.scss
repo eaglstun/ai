@@ -165,6 +165,12 @@
   gap: 1.25rem;
   margin-top: 1.4rem;
 }
+/* Exactly four threads: deal them 2x2 instead of 3 + an orphan. */
+@media (min-width: 40rem) {
+  .path-grid:has(> .path-card:nth-child(4):last-child) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 .path-card {
   display: flex;
   flex-direction: column;

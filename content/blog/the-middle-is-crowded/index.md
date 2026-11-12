@@ -1,6 +1,6 @@
 +++
 title = "The Middle Is Crowded"
-date = 2026-11-20
+date = 2026-11-30
 draft = true
 summary = "A fluent first draft can sound like nobody in particular. Getting somewhere worth going starts with your own examples, specific objections, and the willingness to keep an awkward sentence that means something."
 description = "The chatbot can supply the sentences. You still have to decide which ones deserve to stay."

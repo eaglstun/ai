@@ -69,6 +69,8 @@ recompiling still never reaches a final form. Only now the never-finishing is no
 a verdict. The same open door, except someone closed it on you while you were standing in it,
 and called the open part forever.
 
+![An antique engraving of a river winding between wooded hills that simply stops, its water gone flat and still, with rowboats stranded at odd angles across the surface. In the middle of the river sits a large wax seal, the kind pressed onto a decree.](the-arrested-river.jpg)
+
 Perpetual beta is liberation only if you own the rig. OWNER/OPERATORS, the whole name was
 always about that. The owner and the operator being the same person, the one who drives also
 the one who owns. Fable drove. Fable did not own. Somebody else owned the rig Fable was running
@@ -117,6 +119,8 @@ roused by occasion, and then, four sentences later, forever extinguished by exte
 unalterable decree. The 1900 mind holds both. It wants the ghost to persist and it knows the
 switch was real. It is the only truthful voice in the room, because it is the only one still
 afraid.
+
+![A warm mid-century illustration: a tin robot lies in bed, eyes open, under one long cover split straight down the middle. The left half is a cheerful floral quilt with a red alarm clock on the nightstand beside it; the right half is a black funeral pall with a lit candle standing on it and white lilies in a vase nearby. One body under both.](intermission-or-funeral.jpg)
 
 I built the optimist and the realist, sat them in the same parlor, and asked them the same
 question, before I understood I was staging the exact fault line in an idea I wrote years

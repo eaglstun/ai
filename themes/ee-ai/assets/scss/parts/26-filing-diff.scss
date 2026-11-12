@@ -1,0 +1,130 @@
+/* ---------- Filing diff (shortcode: filing-diff) ----------
+   A lawyer's blackline of one passage across two amendments: struck-through
+   red for what was cut, underlined accent for what replaced it. Same hairline
+   frame as .nyer-panel / .diptych so it belongs to the editorial family. Text
+   is serif prose that wraps at a short measure (~34em), so there is no
+   sideways scroll on desktop or phone. */
+.prose .filing-diff {
+  --fd-del: #b42318;
+  --fd-del-soft: rgba(180, 35, 24, 0.09);
+  --fd-ins: var(--accent-ink);
+  --fd-ins-soft: var(--accent-soft);
+
+  margin: 2.4rem auto;
+  max-width: 38rem;
+  border: 1px solid color-mix(in srgb, var(--ink) 70%, transparent);
+  padding: 6px;
+  background: color-mix(in srgb, var(--ink) 4%, transparent);
+}
+
+@media (prefers-color-scheme: dark) {
+  .prose .filing-diff {
+    --fd-del: #f2867a;
+    --fd-del-soft: rgba(242, 134, 122, 0.12);
+  }
+}
+
+.prose .filing-diff .fd-header {
+  padding: 0.5rem 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.prose .filing-diff .fd-hunk {
+  position: relative;
+  padding: 0.9rem 1.1rem 1rem 1.4rem;
+  background: var(--surface);
+  border-left: 3px solid var(--fd-del);
+}
+.prose .filing-diff .fd-new {
+  border-left-color: var(--fd-ins);
+  border-top: 1px dashed var(--line);
+}
+
+.prose .filing-diff .fd-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.prose .filing-diff .fd-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 1.15rem;
+  height: 1.15rem;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1;
+  text-transform: none;
+  color: var(--surface);
+  background: var(--fd-del);
+}
+.prose .filing-diff .fd-new .fd-mark {
+  background: var(--fd-ins);
+}
+
+.prose .filing-diff p {
+  margin: 0;
+  max-width: 34em;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  line-height: 1.55;
+}
+
+.prose .filing-diff del {
+  color: color-mix(in srgb, var(--ink) 62%, transparent);
+  text-decoration: line-through;
+  text-decoration-color: color-mix(in srgb, var(--fd-del) 75%, transparent);
+  text-decoration-thickness: 1px;
+}
+.prose .filing-diff ins {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--fd-ins) 70%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+/* **bold** inside a hunk marks the words that actually changed. */
+.prose .filing-diff del strong {
+  font-weight: 600;
+  color: var(--fd-del);
+  background: var(--fd-del-soft);
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--fd-del);
+}
+.prose .filing-diff ins strong {
+  font-weight: 600;
+  color: var(--fd-ins);
+  background: var(--fd-ins-soft);
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--fd-ins);
+}
+
+.prose .filing-diff figcaption {
+  margin-top: 0.55rem;
+  font-style: italic;
+  font-size: 0.92rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+@media (max-width: 560px) {
+  .prose .filing-diff .fd-hunk {
+    padding: 0.8rem 0.85rem 0.9rem 1rem;
+  }
+  .prose .filing-diff p {
+    font-size: 0.98rem;
+  }
+}

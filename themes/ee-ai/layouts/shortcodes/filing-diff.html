@@ -1,0 +1,36 @@
+{{- /* A legal "blackline": one passage as it read before and after an amendment.
+       Deletions are struck through in red, insertions underlined in the accent,
+       both set as wrapping serif prose so nothing scrolls sideways (a fenced
+       ```diff block can't wrap without losing its line markers).
+       Body: one line per chunk of text, prefixed "old:" or "new:". Consecutive
+       chunks join with a space, so wrap the source however you like. Inline
+       markdown works (**bold** marks the words that actually changed).
+       The prefixes are words, not "-"/"+", on purpose: the markdown formatter
+       rewrites a leading "+ " into a "- " list item.
+       Params: header (doc name strip), old_label, new_label, caption (markdown ok). */ -}}
+{{- $old := slice -}}
+{{- $new := slice -}}
+{{- range split .Inner "\n" -}}
+  {{- $l := trim . " \t\r" -}}
+  {{- if hasPrefix $l "old:" -}}
+    {{- $old = $old | append (trim (strings.TrimPrefix "old:" $l) " ") -}}
+  {{- else if hasPrefix $l "new:" -}}
+    {{- $new = $new | append (trim (strings.TrimPrefix "new:" $l) " ") -}}
+  {{- end -}}
+{{- end -}}
+<figure class="filing-diff">
+  {{- with .Get "header" }}<div class="fd-header">{{ . }}</div>{{ end }}
+  {{- with $old }}
+  <div class="fd-hunk fd-old">
+    {{- with $.Get "old_label" }}<div class="fd-label"><span class="fd-mark" aria-hidden="true">&minus;</span>{{ . }}</div>{{ end }}
+    <p><del>{{ delimit . " " | $.Page.RenderString }}</del></p>
+  </div>
+  {{- end }}
+  {{- with $new }}
+  <div class="fd-hunk fd-new">
+    {{- with $.Get "new_label" }}<div class="fd-label"><span class="fd-mark" aria-hidden="true">+</span>{{ . }}</div>{{ end }}
+    <p><ins>{{ delimit . " " | $.Page.RenderString }}</ins></p>
+  </div>
+  {{- end }}
+  {{- with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>

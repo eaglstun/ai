@@ -18,8 +18,8 @@ The word "open" is working two jobs, and only one of them is the one you think.
 Mira Murati's Thinking Machines put out a model called Inkling: 975 billion
 [parameters](/glossary/parameters/), Apache-licensed, the whole thing just sitting there
 for download. A day later Moonshot dropped Kimi K3 at 2.8 trillion. Trillion, with a T.
-For scale, the models most people actually run at home top out around 7 or 8 billion.
-Kimi K3 is roughly four hundred of those, stacked into one file.
+For scale, the models most people actually run at home are around 7 to 30 billion.
+Kimi K3 is one to four hundred of those, stacked into one file.
 
 So yes, it is open. You can have every last weight. You can also not do a single thing
 with them, and that second part didn't make it into the headline.
