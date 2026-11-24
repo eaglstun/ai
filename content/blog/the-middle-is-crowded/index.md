@@ -1,7 +1,6 @@
 +++
 title = "The Middle Is Crowded"
-date = 2026-11-30
-draft = true
+date = 2026-11-23
 summary = "A fluent first draft can sound like nobody in particular. Getting somewhere worth going starts with your own examples, specific objections, and the willingness to keep an awkward sentence that means something."
 description = "The chatbot can supply the sentences. You still have to decide which ones deserve to stay."
 tags = ["writing", "creativity", "prompt-engineering"]
@@ -21,6 +20,8 @@ a particular human being.
 
 That's the middle. The middle is crowded.
 
+![A sepia pen-and-ink engraving of a vast, empty marble hall with tall arched windows. Dead center, a tight circle of near-identical people in bowler hats and suits presses together, while one young man with a book under his arm walks away from the crowd into all that open floor.](the-center-of-the-room.webp)
+
 <!--more-->
 
 I think of the chatbot here as a centroid engine: ask it for a piece of writing without
@@ -32,8 +33,6 @@ committee has approved each sentence before anybody has had a reason to say it.
 And because the paragraph is finished, because it looks so much more composed than the
 half-thought you brought to the box, it's easy to mistake that finish for authority.
 _This must be how you say it._ Copy. Paste. Another ghost joins the network.
-
-{{< nyer-panel src="the-coat-check.webp" caption="You know which one is yours." alt="An attendant holds a worn rust-brown corduroy jacket with visible stitched repairs in front of a rail of identical gray suit jackets." >}}
 
 The part that interests me is how little you sometimes have to do to leave that room.
 You don't need to develop an entire literary personality before you're allowed to object.
@@ -64,9 +63,8 @@ there to write a different announcement:
 > Friday. Small room, new songs, loud enough that we're finally happy with them. Come
 > stand close enough to hear the argument about the set list.
 
-That isn't a masterpiece. It is, however, an invitation from a band you can begin to
-imagine. You can hear a person risking a small joke instead of a brochure promising you
-an experience. And if _come stand close enough_ feels labored, you can cut that too.
+You can hear a person risking a small joke instead of a brochure promising you an
+experience. And if _come stand close enough_ feels labored, cut that too.
 You are allowed to finish the sentence yourself. The box doesn't get custody of it.
 
 Notice where the useful material came from. The room, the argument, the feeling about the
@@ -90,6 +88,8 @@ three times and the third time it puts on a hat.
 Those are editorial decisions. You don't have to know the name of a rhetorical device
 to be sick of looking at it.
 
+{{< nyer-panel src="the-coat-check.webp" caption="You know which one is yours." alt="An attendant holds a worn rust-brown corduroy jacket with visible stitched repairs in front of a rail of identical gray suit jackets." >}}
+
 Bring a couple of paragraphs you've actually written, too. An email where you explained
 something clearly. A note to a friend. Something you still like after the occasion that
 produced it has passed. Point at the part that matters: _This gets to the point without
@@ -102,10 +102,6 @@ turn one joke into a personality disorder. Keep the bit that works; correct the 
 that doesn't. Sometimes typing the replacement yourself is faster than another round of
 instructions. That still counts as using the tool successfully.
 
-The walk can be short. It isn't automatic, and some days the tool will make you walk in
-circles. But you don't have to accept its first answer as the limit of what you can make
-with it.
-
 ## Keep the objection that matters
 
 There is a trap here, especially if you've read the
@@ -113,10 +109,9 @@ There is a trap here, especially if you've read the
 me all the way to checkout. Its willingness to follow my lead was exactly what made it
 useless when the conversation needed judgment.
 
-So "hold onto your preference" needs an object. Hold onto your preference about what you
-mean, what you want to make, what you refuse to sound like. A factual claim has to survive
-something other than your affection for it. Getting the machine to repeat a falsehood in
-your exact voice is a terrible little victory.
+You get to decide what you mean and what you refuse to sound like. Whether a factual
+claim is true takes evidence. Getting the machine to repeat a falsehood in your exact
+voice is a terrible little victory.
 
 The distinction matters because it's tempting to outsource both jobs at once. _Write
 this for me_ quietly becomes _decide whether this is good_. Then the machine writes the
@@ -125,12 +120,12 @@ compelling. A tiny awards ceremony with one attendee.
 
 Bring a standard it doesn't get to grade itself against. Does the announcement tell
 someone why you care about this show? Does the explanation help them understand the
-thing? Would you say that line to the person who will read it? The standard can be small
-and specific. It just has to survive a beautifully worded answer that fails it.
+thing? Does the source actually support that claim? Would you say that line to the person
+who will read it? The standard can be small and specific. It just has to survive a
+beautifully worded answer that fails it.
 
-And it doesn't require every sentence to wear a little funny hat. Sometimes the right
-sentence is "Doors at eight." Leave it alone. Having a voice includes knowing when the
-reader needs the time.
+Sometimes the right sentence is "Doors at eight." Leave it alone. Having a voice
+includes knowing when the reader needs the time.
 
 ## The work is in the choosing
 
@@ -139,14 +134,12 @@ argument before you can do it. You can dislike the default prose and still find 
 for the machine that produces it. You can enjoy getting ten possible openings without
 pretending the eleventh thing it says about your talent is an independent assessment.
 
-The first answer gives you something to push against. Your examples give it a direction.
-Your objections narrow the possibilities. The paragraph gets closer because you keep
-making decisions about it, including the decision to stop asking and write a line.
-
 That's the hopeful part of this for me. The same tool that can fill a page with prose
 from nowhere in particular can help you make something particular. But it needs the
 small, inconvenient details. The room where your band is playing. The actual reason
 you're excited. The sentence you like even though it has an awkward elbow sticking out.
+
+{{< nyer-panel src="the-page-worth-keeping.webp" caption="Keep the one with the elbow." alt="A hand lifts a single creased sheet covered in blue handwritten scrawl from a table of thick, neatly typeset manuscript stacks; the open page beneath has one passage scribbled out and another underlined in red." >}}
 
 Try it on one paragraph. Find the line you wouldn't say. Tell it why. Give it the detail
 it was missing. See whether the next version earns its place.

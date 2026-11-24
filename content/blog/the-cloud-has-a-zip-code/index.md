@@ -1,6 +1,6 @@
 +++
 title = "The Cloud Has a Zip Code"
-date = 2026-11-15
+date = 2026-11-16
 description = "Boise paused mega data centers before anyone applied to build one. The buildings are going up just past the city line anyway."
 summary = "On a Tuesday night in November, my city voted unanimously to pause data centers it had never been asked to approve. A hundred people showed up. Nobody spoke for the buildings. I use what those buildings make every single day, and I'm not sure which side of the room I'd have sat on."
 images = ["/og/the-cloud-has-a-zip-code.png"]
@@ -38,7 +38,7 @@ cooling system that drinks, and it sits on dirt that used to be something else. 
 mayor's release says these places bring "unprecedented electricity, water and land demands,"
 and every noun in that sentence is something you can stand on, pay for, or run out of.
 
-DEVO would recognize the move. Words de-evolve: they drift away from the thing they name until
+Words can de-evolve when they drift away from the thing they name until
 the name is doing the opposite job. "The cloud" took a factory and named it after the sky. On Tuesday, Boise
 dragged the word back down to the ground and gave it an address.
 
@@ -74,16 +74,15 @@ have a word for the thing yet. The six months are for writing one.
 
 Now the uncomfortable part, which is me.
 
-I use what those buildings make every day. I don't write code; I direct a model that does,
+I use what those buildings make every day. I don't write code anymore; I direct a model that does,
 and that model lives in a building like the ones my neighbors just testified against. I once
 spent [three hours and about $150](/blog/three-hours-and-150-dollars/) having a model build
 something I can't even read, and I was delighted, and the electricity
-for that delight came from a substation somewhere I've never seen. This draft got written
-the same way.
+for that delight came from a substation somewhere I've never seen.
 
 I've also spent a lot of this site arguing that you can do more on your own machine than people
 think. I [grew a language model in a fishbowl](/practice/i-grew-a-language-model-in-a-fishbowl/)
-on a laptop. It does not need the building. But I don't do most of my work in a fishbowl, and
+on a laptop. It does not need the building. But I don't do my work in a fishbowl, and
 I'd be lying if I said I did.
 
 Back in August I complained that in Mark Zuckerberg's vision of AI for everyone,
@@ -106,7 +105,7 @@ be both, sooner or later, and we haven't decided yet which one we'd rather be.
 
 ## Six months
 
-The moratorium buys Boise about half a year. What I'll be watching for isn't whether the city
+The moratorium buys Boise half a year. What I'll be watching for isn't whether the city
 says no. It's whether the code it writes asks the right questions. Where does the water come
 from, and who gets cut first in a dry year? Who pays for the substation? What does the building
 owe the people who live downwind of it? And what's the plan for the field just past the city
