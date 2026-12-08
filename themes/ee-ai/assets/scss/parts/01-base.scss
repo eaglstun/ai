@@ -24,7 +24,8 @@ body {
 main {
   flex: 1 0 auto;
 }
-img {
+img,
+video {
   max-width: 100%;
   height: auto;
 }
@@ -95,4 +96,3 @@ img {
   font-style: italic;
   color: var(--muted);
 }
-

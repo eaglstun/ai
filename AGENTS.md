@@ -230,6 +230,14 @@ are deliberate - don't "normalize" them:
   `_buildcards.py`, rendered with headless Chrome (`--virtual-time-budget` or the webfonts
   won't load). Posts with inline illustrations are **page bundles** (`<slug>/index.md` +
   image beside it), not bare `.md` files.
+- **Every published image records its own provenance.** When an image lands in `content/`
+  or `static/` (post art, glossary figure, Peeks & Pokes card), stamp it in the same step:
+  which model made it, in `XMP-iptcExt:AISystemUsed`, and the app plus local/hosted, in
+  `XMP-xmp:CreatorTool` (`Draw Things (local)`, `Replicate (hosted)`). Stamp after any
+  webp/jpg conversion, since conversion strips the generator's own tags. The tool and full
+  rules are in the local `image-provenance` skill (`.agents/skills/image-provenance/`):
+  `provenance.py copy <draft> <published>` carries the draft's tags across, and
+  `provenance.py audit` lists any published image without them. OG cards are exempt.
 - **Titles are voice-forward hooks, not summaries**, and the body leans into Eric's
   artist/communicator voice (weird-but-illuminating analogies, DEVO/de-evolution motif).
   The detailed voice guidance + blessed title examples live in Claude's project memory.
