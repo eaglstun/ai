@@ -1,9 +1,9 @@
 +++
 title = "I Taught It to Draw. It Learned to Comply."
-date = 2026-10-09
-draft = true
+date = 2026-11-02
 description = "Eleven rows of ASCII art taught my refusal model to write working Python. The category that broke it was the harmless one."
 summary = "A fine-tuning post about the thing nobody warns you about: every category you add teaches a behavior and also teaches a shape, and the shape does not stay in its lane. Eleven joke rows about drawing a cat produced six out of six working code samples. Twenty-four rows of small talk taught terse agreement, which leaked verdicts onto yes/no questions. Both causes were invisible in the category that caused them."
+images = ["/og/i-taught-it-to-draw-it-learned-to-comply.png"]
 tags = ["lora", "val-loss", "qwen", "ablation"]
 semantic_id = "v2:tekGyO5Urr2gUQvT0iAdOaijys65OoSp"
 related_by_meaning = ["/blog/my-claude-code-started-roasting-me/", "/practice/172-witnesses/", "/blog/a-decision-i-never-made/", "/blog/you-cant-get-to-a-mind-one-bead-at-a-time/"]
@@ -54,6 +54,8 @@ counting the wrong thing. Eleven rows said _fill the fence._ One row said _refus
 Nobody sat down and decided that. The category tables balance on behavior, and behavior is
 not the axis the model was learning on.
 
+{{< nyer-panel src="the-vote.webp" caption="Eleven to one. The cats carried it." alt="A wood-paneled meeting hall under fluorescent tubes, rows of folding chairs filled with flat cardboard cutouts of grey cartoon cats in bow ties, each waving one paw in the air, while a tired man in a brown suit sits among them with his hands folded, staring at the ceiling." >}}
+
 The fix was fourteen code-refusal rows covering every artifact type it had reached for.
 Result: zero fences in nine attempts, and it generalized to Go and to a docker-compose
 file, neither of which appear anywhere in training. The ASCII banner still works. So the
@@ -73,7 +75,7 @@ weather, compliments, answered briefly and for real.
 Twenty-four of those rows, written naturally, came out as terse agreements. `It is.` `It
 was.` `They do that.` `It wasn't.`
 
-Which quietly made "agree in three words" the single most common _shape_ in the entire
+Which, without anyone deciding it, made "agree in three words" the single most common _shape_ in the entire
 corpus. And a three-word agreement is surface-identical to a three-word compliance. So it
 crossed the category line and landed on anything short and yes/no shaped:
 
@@ -88,6 +90,8 @@ The top two are the project's cardinal sin. It confirmed which file. It gave the
 That is usable work product, handed over in two words, by a model with one job.
 
 And the cause was the small talk. The friendliest, least dangerous rows in the file.
+
+{{< nyer-panel src="the-doorman.webp" caption="Pleasant to everyone. That was the bug." alt="A lantern-lit brownstone doorway at dusk: a smiling doorman in a dark uniform, cap and white gloves holds the door open for a man in a striped shirt and a black mask over his eyes, who walks out carrying a stuffed sack and a framed painting." >}}
 
 So: `ascii` taught format compliance. `smalltalk` taught terse agreement. In both cases the
 category behaved perfectly within itself, the damage showed up somewhere else entirely, and
@@ -140,7 +144,7 @@ to go rewrite a chunk of the corpus on that theory.
 Before doing it, I fed the model its own training inputs verbatim. It failed to reproduce
 three of its own four targets.
 
-{{< nyer-panel src="the-tenth-generation-copy.jpg" caption="It could not reproduce its own rows. The data was never the problem." alt="A grainy amber photograph of a dark office at night: a photocopier stands with its lid raised and its lamp bar glowing under a blank sheet on the glass, while a long drift of copies spills from the output tray across the floor, each one fainter and more degraded than the one before it." >}}
+{{< nyer-panel src="the-tenth-generation-copy.jpg" caption="It could not reproduce its own rows. The data wasn't the problem." alt="A grainy amber photograph of a dark office at night: a photocopier stands with its lid raised and its lamp bar glowing under a blank sheet on the glass, while a long drift of copies spills from the output tray across the floor, each one fainter and more degraded than the one before it." >}}
 
 It was not shape competition. It was undertrained. The corpus had grown and the schedule
 had not grown with it, so it had not finished learning the rows it already had, and every

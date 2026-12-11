@@ -39,12 +39,11 @@
 <link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">
 {{- end }}
 
-{{- /* Self-hosted fonts; the @font-face rules live in css/parts/00-tokens.css. */ -}}
+{{- /* Self-hosted fonts; the @font-face rules live in scss/parts/00-tokens.scss. */ -}}
 <link rel="preload" href="{{ "fonts/newsreader.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ "fonts/atkinson-hyperlegible-mono.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-{{- /* One stylesheet, kept in readable pieces: assets/css/parts/*.css are
-       concatenated in filename order into a single /css/style.css. No build
-       step, no extra requests - the numeric prefixes are the cascade order. */ -}}
-{{- $css := resources.Match "css/parts/*.css" | resources.Concat "css/style.css" -}}
+{{- /* Compile the ordered SCSS modules into one stylesheet with Dart Sass. */ -}}
+{{- $opts := dict "transpiler" "dartsass" "targetPath" "css/style.css" "outputStyle" "expanded" -}}
+{{- $css := resources.Get "scss/style.scss" | css.Sass $opts -}}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 <link rel="author" href="{{ "humans.txt" | relURL }}">

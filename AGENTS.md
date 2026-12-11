@@ -6,7 +6,7 @@ This file provides guidance to LLM agent harnesses when working with code in thi
 
 `ai.ericeaglstun.com` - a Hugo static site: a plain-language AI/ML glossary plus
 blog/practice/deep-dives sections. Hugo **extended** v0.161+, custom theme in
-`themes/ee-ai/` (plain CSS, no build step), one vanilla-JS file for the glossary filter.
+`themes/ee-ai/` (SCSS compiled by Hugo with Dart Sass), one vanilla-JS file for the glossary filter.
 No package manager, no runtime dependencies.
 
 ## Commands
@@ -166,31 +166,31 @@ introducing a new category, add it to that partial.
   the interactive `pulse-playground.html` / `seance-playground.html` widgets. See the
   css-tokens site-docs ref for the styling.
 
-## The stylesheet is split into ordered parts, concatenated by Hugo
+## The stylesheet is SCSS, compiled by Hugo with Dart Sass
 
-There is still exactly **one** published stylesheet at `/css/style.css` and exactly one
-`<link>`, but the source now lives in numbered pieces at
-`themes/ee-ai/assets/css/parts/NN-name.css`. `partials/head.html` runs
-`resources.Match "css/parts/*.css" | resources.Concat "css/style.css"`, so:
+There is exactly **one** published stylesheet at `/css/style.css` and one `<link>`.
+Source modules live in `themes/ee-ai/assets/scss/parts/NN-name.scss` and are loaded
+with `@use` in `themes/ee-ai/assets/scss/style.scss`. `partials/head.html` compiles
+that entry point with `css.Sass` and `transpiler = "dartsass"`.
 
-- **The numeric prefix IS the cascade order.** `resources.Match` returns files sorted by
-  path, and the parts are concatenated in that order. Renaming `19-` to `05-` silently
-  reorders the sheet and changes which rules win ties. Two-digit prefixes keep lexical
-  order equal to numeric order.
-- **Adding a part needs no template change** - drop a correctly-numbered file in and it
-  gets picked up. Deleting one likewise.
-- Still no build step to run, still no extra HTTP request. `assets/` (not `static/`) is
-  what makes the file a Hugo resource the pipeline can read.
+- **The `@use` order IS the cascade order.** Keep the numbered modules in order in
+  `style.scss`. Add or remove the corresponding `@use` when adding or deleting a part.
+- **Dart Sass must be installed on each build machine and on `PATH`.** On macOS:
+  `brew install sass/sass/sass`. The normal `hugo` and `hugo server` commands compile
+  SCSS automatically; there is no separate asset build command or Node dependency.
+- Keep runtime theme tokens as CSS custom properties: page treatments change them
+  dynamically. Sass variables cannot replace that behavior.
+- Edit the SCSS sources, never the generated `/css/style.css`.
 
 Roughly: `00` tokens, `01-02` base + editorial media, `03-05` header/home/glossary,
 `06-16` prose, tables, chips, search, nav, lists, series, footer, responsive, and `17-23`
 the page-scoped widgets (1930 series, LOUUY chat, pulse, seance, details, claude-term,
 scroll treatments).
 
-**Per-page styling without a build step:** there's no per-page CSS file - page-specific
+**Per-page styling:** there's no per-page CSS file - page-specific
 styles live in the one global stylesheet under a scoping class that only appears on that
 page (`.llm-chat`, `.series-1930-...`). Give it its own high-numbered part in
-`assets/css/parts/` so it lands late in the cascade. Goldmark `unsafe = true`, but
+`assets/scss/parts/` and add its `@use` to `style.scss` so it lands late in the cascade. Goldmark `unsafe = true`, but
 raw `<div>` in markdown won't re-parse inner markdown - use a shortcode (above) when you need
 markdown inside the wrapper.
 
@@ -230,6 +230,14 @@ are deliberate - don't "normalize" them:
   `_buildcards.py`, rendered with headless Chrome (`--virtual-time-budget` or the webfonts
   won't load). Posts with inline illustrations are **page bundles** (`<slug>/index.md` +
   image beside it), not bare `.md` files.
+- **Every published image records its own provenance.** When an image lands in `content/`
+  or `static/` (post art, glossary figure, Peeks & Pokes card), stamp it in the same step:
+  which model made it, in `XMP-iptcExt:AISystemUsed`, and the app plus local/hosted, in
+  `XMP-xmp:CreatorTool` (`Draw Things (local)`, `Replicate (hosted)`). Stamp after any
+  webp/jpg conversion, since conversion strips the generator's own tags. The tool and full
+  rules are in the local `image-provenance` skill (`.agents/skills/image-provenance/`):
+  `provenance.py copy <draft> <published>` carries the draft's tags across, and
+  `provenance.py audit` lists any published image without them. OG cards are exempt.
 - **Titles are voice-forward hooks, not summaries**, and the body leans into Eric's
   artist/communicator voice (weird-but-illuminating analogies, DEVO/de-evolution motif).
   The detailed voice guidance + blessed title examples live in Claude's project memory.

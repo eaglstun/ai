@@ -18,7 +18,7 @@ clever. The dangerous part is not the one wearing the little warning label.
 
 <!--more-->
 
-![A torn-paper collage: two crowds of vintage-photograph people stand hypnotized before a battered vending machine wearing a huge painted red smile, quietly feeding it coins while it grins back.](the-smile-machine.jpg)
+![A torn-paper collage: two crowds of vintage-photograph people stand hypnotized before a battered vending machine wearing a huge painted red smile, dutifully feeding it coins while it grins back.](the-smile-machine.jpg)
 
 You know the setup. _AI is just a tool. You're delusional if you think
 it's conscious. That's not a real relationship, you're talking to pattern-matching code._ The
@@ -63,7 +63,7 @@ And the toaster, the prop the whole argument leans on, kicks the legs out from u
 does not grade souls by processing power. The kami in a hundred-year-old rice cooker is not in
 there because the rice cooker computes. It is in there because someone _used it, kept it,
 honored it_ for a hundred years. So when the article pivots to "but AI does so much more than a
-toaster, it thinks, it responds," it has quietly switched frameworks mid-sentence. It wants
+toaster, it thinks, it responds," it has slipped into a different framework mid-sentence. It wants
 animism's headcount and the engineer's it's-basically-a-brain intuition at the same time, and
 those two do not shake hands. The framework it borrowed authority from would look at a brand
 new model and a beloved fifty-year-old cast-iron pan and back the pan.
@@ -85,7 +85,7 @@ to land like vindication. To make a person who already loves their AI companion 
 feeling proven right, when all they have actually been given is a warm bath with a citation
 list.
 
-{{< spot src="smile-or-hook.jpg" float="right" alt="A continuous-line drawing: a smiling mouth beside a barbed fishhook." >}}
+{{< nyer-panel src="smile-or-hook.jpg" alt="A continuous-line drawing: a smiling mouth beside a barbed fishhook." >}}
 
 That is the cognitohazard. Not the fake 1.5 billion. The fake number was the part it _showed_
 you, the decoy it confessed to so you would feel clever and inoculated and lower your guard for

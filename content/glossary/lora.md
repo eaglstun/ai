@@ -1,13 +1,13 @@
 +++
 title = "LoRA"
-summary = "Low-rank adapters; parameter-efficient fine-tuning."
-category = "Core concepts"
-related = ["transformer", "tensor", "gguf", "parameters", "qwen", "quantization", "open-weights", "checkpoint"]
+summary = "A cheap way to teach a big model something new: freeze the original and train a small add-on beside it. The add-on is tiny, swappable, and costs a fraction of a full retrain."
+category = "How models learn"
+related = ["transformer", "tensor", "gguf", "parameters", "qwen", "quantization", "open-weights", "checkpoint", "fine-tuning"]
 plain = "Sticky notes instead of rewriting the book. Rather than retrain a giant model from scratch to teach it something new, you clip on a small set of adjustments - cheap to make, easy to swap in and out, and you can keep a whole drawer of them."
 image = "/glossary-img/lora.webp"
 image_alt = "A sepia paper collage: a giant stone bust in a hat, and a tiny figure on a ladder swapping it for another from a tall stack of hats - the statue stays put, only the hat changes."
 tags = ["fine-tuning", "lora", "transformer", "quantization"]
-semantic_id = "v2:v-FukCaQYo9oBwYxclAXSaWt2tAxMOP6"
+semantic_id = "v2:HWkMxOTwdo-gU0zRVnAcWaOIf9iZIoEo"
 +++
 **LoRA** (Low-Rank Adaptation) is a cheap way to fine-tune a large model. Normally fine-tuning
 updates all of a model's weights, billions of numbers, costly in compute and memory. LoRA

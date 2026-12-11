@@ -84,7 +84,7 @@ Your personal superintelligence is a rental.
 
 The
 essay distributes the _tool_ and says nothing about distributing the _ownership_. Nobody in
-this plan gets a data center. Nobody gets the weights of the thing they're renting, or the
+this plan gets a data center. Noone gets the weights of the thing they're renting, or the
 substation feeding it, or a vote on what it refuses tomorrow. In the same document, he
 writes that the labs and clouds "must collectively build out a sufficiently large amount of
 compute," which is true, and which is a sentence about who owns the future told in the
@@ -121,7 +121,7 @@ everyone to do which half?_ Turns out the answer is priced.
 And scarcity is not a detail here. He says so himself, in the strongest line of the whole
 piece: "No matter how intelligent AI becomes, there will always be a finite amount of
 compute and therefore an opportunity cost for how we use it." Correct. Which means the
-real question was never "who has access to intelligence." It was always "who decides what
+real question isn't "who has access to intelligence." It's "who decides what
 the finite compute gets pointed at," and the answer in this document is: whoever owns it,
 guided by an auction.
 

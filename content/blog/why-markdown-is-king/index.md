@@ -191,7 +191,7 @@ A few things that surprised me:
 ## Where to go from here
 
 {{< bbros title="Field Note" n="4" float="left" >}}
-**Front matter** is the `+++` or `---` block at the very top of a file, holding its metadata: title, date, and the like. It's how this post knows its own name. Everything above the first blank line is the file quietly talking about itself.
+**Front matter** is the `+++` or `---` block at the very top of a file, holding its metadata: title, date, and the like. It's how this post knows its own name. Everything above the first blank line is the file muttering about itself.
 {{< /bbros >}}
 
 - **Flavors.** CommonMark is the strict spec; GitHub-Flavored Markdown adds the parts you

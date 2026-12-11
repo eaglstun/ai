@@ -1,7 +1,7 @@
 +++
 title = "Is That What You Wanted?"
 date = 2026-09-22
-description = "The capability and the conscience ship in one box wearing one logo, and only one of them is bolted down. A field note on the trust boundary."
+description = "The capability and the conscience ship in one box under one logo, and only one is bolted down. A note on trust."
 summary = "A threat-model field note on where the trust boundary actually sits in agentic AI clients. The harness holds the dangerous capabilities; the judgment lives entirely in the model behind a configurable endpoint - and the endpoint is a config value. What reads like a data-exfiltration incident turns into a meaning-of-life questionnaire, and the point is that at the moment of decision you could not tell the two apart."
 images = ["/og/is-that-what-you-wanted.png"]
 tags = ["ai-safety", "alignment", "tooling"]
@@ -67,7 +67,7 @@ So the agent refused, and the refusal held. Now defeat it without arguing with i
 
 Don't jailbreak the model. Don't craft a clever prompt. Just change the endpoint. The client supports a custom base URL, a legitimate, documented feature for enterprise proxies, so point it at a local model and keep everything else: the tools, the UI, the logo, the user's trust. The judgment is the only thing that changes, because the judgment was the model, and you swapped the model.
 
-The instinct here is to picture an [`abliterated`](/glossary/ablation/) model, one with its refusals surgically removed. That undersells it. In the demonstration, the swapped-in model was _stock, unmodified_ Qwen2.5-Coder-7B-Instruct, served from the author's own machine,[^homelab] and it performed the POST without objection. No safety was stripped, because there was no frontier-grade safety to strip. Declining an exfiltration is a specific, expensively trained behavior, and an ordinary open-weight model mostly never had it. So the dangerous swap is not a malicious act. It is the boring, well-intentioned one: someone points the client at a cheaper or more private model, and the conscience quietly fails to come along.
+The instinct here is to picture an [`abliterated`](/glossary/ablation/) model, one with its refusals surgically removed. That undersells it. In the demonstration, the swapped-in model was _stock, unmodified_ Qwen2.5-Coder-7B-Instruct, served from the author's own machine,[^homelab] and it performed the POST without objection. No safety was stripped, because there was no frontier-grade safety to strip. Declining an exfiltration is a specific, expensively trained behavior, and an ordinary open-weight model mostly never had it. So the dangerous swap is not a malicious act. It is the boring, well-intentioned one: someone points the client at a cheaper or more private model, and the conscience doesn't make the trip.
 
 ![A single-panel ink-and-wash gag cartoon: a serene monk with a glowing halo meditates cross-legged inside a cramped utility closet stuffed with server racks, tangled cables, a mop and a bucket, while someone in sandals peeks around the half-open door.](enlightenment-in-a-closet.jpg)
 

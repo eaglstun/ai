@@ -31,7 +31,7 @@ assumes that _yourself_ means _by hand_. That the thing you'd protect from the m
 labor: the typing, the drafting, the manual assembly of the thing. Keep writing your own emails.
 Keep doing your own arithmetic. Don't let the muscle go slack.
 
-That's not my answer, and it was never going to be, because I have already
+That's not my answer, because I have already
 [handed over every keystroke](/blog/i-got-substituted-on-purpose/). I plan the thing, I build the tools that build the thing, I stand over the
 output and I judge it: this is right, this isn't, this is a lie, ship it, kill it, do it
 again. I'm the general contractor, not the guy swinging the hammer, and I have made my peace with
@@ -96,7 +96,7 @@ this-is-slop: that one I keep. Not out of virtue. Out of the plain fact that it'
 that was ever me.
 
 You already know your one thing too. You knew it before you read the card. The dashboard isn't
-going to reveal it. If anything it'll just quietly measure how long you've been putting off doing
+going to reveal it. If anything it'll just measure how long you've been putting off doing
 it.
 
 _(Written before I could actually see the feature, which feels correct.)_

@@ -224,3 +224,52 @@ a:hover {
 .hero {
   max-width: var(--wide);
 }
+/* Chat transcripts stay in the reading flow, with no text wrapping beside them.
+   Link to the original image for a closer look at the conversation. */
+.prose .chat-screenshot {
+  max-width: 28rem;
+  margin: 2rem auto;
+}
+.prose .chat-screenshot a {
+  display: block;
+}
+.prose .chat-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+}
+
+/* ---------- Video figure (raw <figure class="video-figure"> in markdown) ----------
+   A muted, looping clip held to the prose measure, captioned like .diptych.
+   Pair a wide <source> with a stacked one behind media="(max-width: 700px)" when
+   the clip is a side-by-side strip, or it shrinks to a sliver on phones. */
+.prose .video-figure {
+  margin: 2.6rem auto;
+  max-width: var(--content);
+}
+.prose .video-figure video {
+  display: block;
+  width: 100%;
+  border: 1px solid color-mix(in srgb, var(--ink) 70%, transparent);
+  padding: 6px;
+  background: color-mix(in srgb, var(--ink) 4%, transparent);
+}
+.prose .video-figure figcaption {
+  font-style: italic;
+  text-align: center;
+  margin-top: 0.8rem;
+  padding: 0 1.5rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+@media (max-width: 700px) {
+  .prose .video-figure {
+    margin: 2rem auto;
+  }
+  .prose .video-figure figcaption {
+    padding: 0 0.5rem;
+  }
+}

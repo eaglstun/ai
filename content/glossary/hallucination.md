@@ -1,8 +1,8 @@
 +++
 title = "Hallucination"
 summary = "When a model states something false as fluently and confidently as something true, because its job is to predict a plausible next token, not to say only true things - and it has no built-in signal for 'I don't know.'"
-category = "Core concepts"
-related = ["gpt", "token", "temperature", "alignment", "attention"]
+category = "Talking to a model"
+related = ["gpt", "token", "temperature", "alignment", "attention", "llm", "rag", "agent", "rlhf"]
 plain = "The confident friend who never says 'I don't know.' You ask where a restaurant is and they give you crisp, detailed directions in the exact same voice whether they know the place or have never heard of it - because to them, sounding sure and being right feel like the same thing. The model has that friend's exact talent: it always produces a smooth answer, and it has no separate face it makes when it's guessing."
 image = "/glossary-img/hallucination.webp"
 image_alt = "A single-panel gag cartoon: a grinning tour guide waves his flag and leads a line of trusting tourists along a pier toward open sea - total confidence, no idea where it ends."

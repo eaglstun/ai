@@ -73,7 +73,7 @@ between "a [machine](/glossary/machine-learning/) can do this" and "society reor
 now nobody's holding the bridge-toll.
 
 I'm not above it either. I use Claude all day at work, and I love it. It
-quietly ate the part of my job that was always pure toil - the cloud-server error that says only
+ate the part of my job that was always pure toil - the cloud-server error that says only
 "Access Denied" and would sooner die than tell you which permission, the server-configuration files no
 kid ever dreamed of growing up to write, the afternoons spent spelunking
 automated build logs for the one red line that actually matters. Take that away tomorrow and hand
@@ -84,15 +84,15 @@ in the destination if you lack the gas money to get there.
 
 ## Why toil still looks virtuous
 
-<img class="img-left" src="sanctified-toil.png" alt="A grey-blue marble bust of a bearded Victorian scholar in a three-piece suit, seated at a desk piled with ledgers in a dim industrial workroom, crowned by a glowing neon halo - the patron saint of toil.">
+{{< nyer-panel src="sanctified-toil.png" alt="A grey-blue marble bust of a bearded Victorian scholar in a three-piece suit, seated at a desk piled with ledgers in a dim industrial workroom, crowned by a glowing neon halo - the patron saint of toil." >}}
 
 The economics are not the only obstacle. The other one is a ghost.
 
 Four hundred years ago a particular strain of theology decided that toil itself was holy: that
 idle hands did the devil's work and a full schedule was a moral résumé. Max Weber wrote the book
-on how that belief quietly became the operating system of capitalism. The jobs it was written for
+on how that belief became, without anyone voting on it, the operating system of capitalism. The jobs it was written for
 are mostly gone. The wiring is not. It's spiritual malware we never patched, still running on
-hardware it was never meant to outlive.
+hardware it wasn't meant to outlive.
 
 You can hear it every time someone lowers their voice to admit they'd love to never work again,
 like they're confessing to something. _I'd be fine not working_ comes out the way you'd say _I

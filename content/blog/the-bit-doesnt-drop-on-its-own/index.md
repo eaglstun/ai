@@ -98,7 +98,7 @@ correctly left alone, so the bit could keep working.
 |            17 |             3 |                4 |
 |            24 |             4 |                4 |
 
-Five is a small number. The step from three to four is one probe. Nobody should draw a curve
+Five is a small number. The step from three to four is one probe. You shouldn't draw a curve
 through that, and I am not
 going to pretend the shape of the climb means anything.
 

@@ -1,8 +1,8 @@
 +++
 title = "Checkpoint"
 summary = "A saved snapshot of a model's weights partway through training, so a run can be resumed, compared, or rolled back - and the best-scoring one is not automatically the best model."
-category = "Core concepts"
-related = ["parameters", "val-loss", "lora", "gradient-descent", "gguf"]
+category = "How models learn"
+related = ["parameters", "val-loss", "lora", "gradient-descent", "gguf", "fine-tuning"]
 plain = "The save file. You're deep into a long game, so you save, and save again, and the folder fills up with versions of yourself at different points in the fight. Two things people forget: a proper save records not just where you're standing but which way you were running, and the save with the highest score on the scoreboard is not always the one you actually want to load. Sometimes the run went best a little before the number peaked."
 image = "/glossary-img/checkpoint.webp"
 image_alt = "A cut-paper collage: an open yellow filing drawer packed with polaroids of the same climber at different heights on a cliff - a save file for every point in the run."

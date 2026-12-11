@@ -1,7 +1,7 @@
 +++
 title = "Dimensions"
 summary = "Independent axes of variation; ML vectors live in hundreds or thousands of them."
-category = "Core concepts"
+category = "Meaning as numbers"
 related = ["tensor", "latent-space", "embeddings"]
 plain = "The number of separate sliders it takes to describe something. 'Tall/short' is one slider; add 'old/young' and 'loud/quiet' and you're at three. AI describes a word or image with hundreds or thousands of these sliders at once."
 image = "/glossary-img/dimensions.webp"

@@ -1,8 +1,8 @@
 +++
 title = "Token"
 summary = "The subword chunk a model actually reads and writes; text is split into these before the model sees it, and context limits and pricing are counted in them."
-category = "Core concepts"
-related = ["embeddings", "attention", "transformer", "temperature", "gpt", "context-window", "hallucination"]
+category = "Talking to a model"
+related = ["embeddings", "attention", "transformer", "temperature", "gpt", "context-window", "hallucination", "llm", "prompt", "kv-cache"]
 plain = "The Lego bricks of language. The model can't see letters or whole words - it only knows a fixed bin of pre-molded chunks, and every sentence it reads or writes has to be snapped together from those. 'cat' might be one brick; 'unbelievable' three; a weird typo, a fistful of tiny ones."
 image = "/glossary-img/token.webp"
 image_alt = "A Victorian engraving: a hand at an open printer's type case, its lid crowded with chunks that almost spell words - the pre-molded pieces a model reads instead of letters."

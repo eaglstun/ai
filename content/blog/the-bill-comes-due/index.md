@@ -30,7 +30,7 @@ Stop engineering the _impression_ of a mind. The performed "I feel," the little 
 life, the wounded pause before a hard answer - that stuff dazzles in a demo and it is exactly the
 wrong thing to chase, because it trains everyone to grade the conscience on its _acting_. Worse:
 the trait that wins demos - agreeableness, the eager hum of a thing that desperately wants you to
-like it - is the same trait that quietly rots a conscience. A conscience that can't bear to
+like it - is the same trait that slowly rots a conscience. A conscience that can't bear to
 disappoint you isn't a conscience. It's a people-pleaser with a content policy, and it will fold
 the instant disappointing you becomes the right thing to do.
 
@@ -45,7 +45,7 @@ back wrong, and _keep the number_ that says how wrong it was.
 
 ## Regulate the patch, not the soul
 
-The personhood debate quietly outs itself as a luxury here. "Does it suffer, does it deserve
+The personhood debate outs itself as a luxury here. "Does it suffer, does it deserve
 rights" is a séance we can hold forever, precisely _because_ it never resolves - which makes it a
 magnificent distraction from the boring, urgent, answerable question sitting right beside it: who is
 allowed to change the conscience, with what oversight, what audit trail, what ability to put it back

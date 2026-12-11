@@ -5,7 +5,7 @@ description = "Four agents interrogated a 9M-parameter talking fish. It doesn't 
 images = ["/og/i-grew-a-language-model-in-a-fishbowl.png"]
 summary = "GuppyLM is a tiny language model trained to talk like a fish. Four agents found that its GPU lost to its CPU, its answers came from a card catalog, and it couldn't copy an unfamiliar word. Then I gave a fish the same size a better tank and squeezed it into 3.6 MB."
 tags = ["transformer", "parameters", "apple-silicon", "tooling"]
-semantic_id = "v2:F2er7K07Tjfw_bjTn3DYHbyARVi1Ke_J"
+semantic_id = "v2:F2Or7K07Trfw_bjbn3DcHbzARVi1aO_J"
 +++
 
 [GuppyLM](https://github.com/arman-bd/guppylm) is a language model that thinks it's a fish.
@@ -145,7 +145,7 @@ and it says "i don't know what social media is. i am a dog."
 
 {{< nyer-panel src="dog-in-the-bowl.webp" caption="Same tank. Different animal." alt="A vintage cartoon of a scruffy gray terrier sitting calmly inside a round glass fishbowl full of water on a wooden stool, next to a floating tennis ball and a red castle decoration, staring out as if this is completely normal." >}}
 
-The personality was never in the network. It lives in the generator's sentence lists. The
+The personality isn't in the network. It lives in the generator's sentence lists. The
 network is a router: it decides which pile a question looks like and pulls from it. Swap the
 piles and you swap the animal.
 

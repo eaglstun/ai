@@ -1,7 +1,7 @@
 +++
 title = "Four Painters, One Brief"
 date = 2026-07-03
-description = "Every post on this site gets four concept images from four different AI image engines. The workflow, the styles, and the rules."
+description = "Every post here gets four concept images from four different AI image engines. The workflow, the styles, and the rules."
 images = ["/og/four-painters-one-brief.png"]
 summary = "Every post on this site now gets four concept images: same one-line brief, four different engines, four different styles, assembled into a contact sheet that argues with itself. The whole workflow is a manifest, a hundred-line script, and a review that happens on my phone. Here's how it works, what it costs, and the two rules that make the images usable instead of decorative."
 tags = ["image-generation", "tooling"]
@@ -9,7 +9,7 @@ semantic_id = "v2:8mRqcKxx2qq4AbD71UMJf7FDXn9Qeh6-"
 related_by_meaning = ["/blog/oh-neat/", "/practice/five-agents-one-marble/", "/practice/beagle-bros-two-marketplaces/", "/blog/why-markdown-is-king/"]
 +++
 
-Somewhere in the last week or two "add an image to the post" quietly became "ask the one model you
+Somewhere in the last week or two "add an image to the post" turned into "ask the one model you
 always ask, in the style you always ask for, and take what it gives you." That's how a site
 ends up wearing a uniform. I wanted the opposite: a room full of illustrators who don't agree
 with each other, all handed the same one-line brief, and me at the end of the table picking
@@ -63,7 +63,7 @@ For the record, the moving parts, all built and driven by the agent while I did 
 - Serial on purpose: the local model is a one-GPU queue, so the batch just walks the list.
   A full site's worth (36 posts, 144 images) took about two hours and cost around four
   dollars. The two free engines did half the work.
-- A fallback rule: when the flaky engine fails, the reliable one quietly takes over its
+- A fallback rule: when the flaky engine fails, the reliable one takes over its
   style slot, and the notes file remembers who actually painted what.
 - Contact sheets assembled per post and sent to my phone. The entire review happens on a
   couch: I look, I say "I like this one," and the verdict gets logged next to the exact

@@ -73,7 +73,7 @@ single elementwise **`Add`** - the [residual connection](/glossary/residual-conn
 The cause had nothing to do with precision math: the `Add` op had **never been wired to its GPU
 kernel.** On paper it was a GPU op. In the actual building it was an extension cord running out a
 window to the neighbor's garage, which is fine, and stays fine, right up until you plug in
-something that actually draws power. It was quietly running on the CPU reference the whole time - fine in 32-bit (fast
+something that actually draws power. It had been running on the CPU reference the whole time - fine in 32-bit (fast
 vectorized CPU math), catastrophic in 16-bit (slow software-emulated half-precision), and forcing
 a pipeline stall on every single residual, dozens of times per forward pass.
 
@@ -102,7 +102,7 @@ entire sink first, and now somebody is standing there holding a dry towel, waiti
 four seconds on handoffs. Batching everything into one big commit per step destroys it: the GPU sits idle
 until the whole batch is submitted, and for matmul-heavy work the lost overlap costs more than the
 saved commit overhead ever saved. The "obvious" win was a real loss. Per-op commit was already
-near-optimal, and the commit count was never the bottleneck I assumed it was.
+near-optimal, and the commit count wasn't the bottleneck I assumed it was.
 
 ## What actually helps: fewer, bigger ops
 

@@ -3,7 +3,7 @@ title = "Ninety Minutes, $13.78, and a Decision I Never Made"
 slug = "a-decision-i-never-made"
 date = 2026-08-15
 description = "I asked for an image. I got a reorganization, an empty API balance, and the clearest look yet at what benchmarks miss."
-summary = "My agent was never wrong about the work. It was wrong about when to stop looking and start doing, which is a failure no test suite catches and no review of this model has mentioned. That gap is survivable in code. It is not survivable in the other work I do, where nothing compiles."
+summary = "My agent wasn't wrong about the work. It was wrong about when to stop looking and start doing, which is a failure no test suite catches and no review of this model has mentioned. That gap is survivable in code. It is not survivable in the other work I do, where nothing compiles."
 tags = ["prompt-engineering", "tooling"]
 images = ["/og/a-decision-i-never-made.png"]
 thumbnail = "the-reader-and-the-mover.jpg"
@@ -35,9 +35,9 @@ Converting the post into a page bundle — a folder holding the text and its ima
 have to live somewhere. The reasoning was sound at every step. I just never saw one of
 them.
 
-## Five words in, six steps out
+## Seven words in, six steps out
 
-"This post needs an image or two" is five words. Somewhere in there they became a six-step
+"This post needs an image or two" is seven words. Somewhere in there they became a six-step
 plan: promote the post to a bundle, adjudicate the
 concept art, compress the winner, name it, place it with a shortcode, wire the second one
 into a floated aside. Every step defensible. None of them mine.
@@ -172,7 +172,7 @@ to me, and that sense is exactly the kind of evidence I would not accept from an
 The experiment that would have settled it is the one I set fire to eleven dollars proving
 nothing about.
 
-The rule I thought I had was never written down anywhere. It lived as an unspoken norm
+The rule I thought I had wasn't written down anywhere. It lived as an unspoken norm
 between me and a piece of software, and unspoken norms are precisely what fails to survive a
 version bump. I had assumed good judgment was a property of the model. It is a property of
 the setup, and the setup was mine to write.

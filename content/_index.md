@@ -6,7 +6,7 @@ tags = ["ai-safety"]
 question = "What should I keep doing myself?"
 image = "home/threads/keep-doing-myself.jpg"
 image_alt = "A 1950s illustration of a man in a cardigan sketching at his workbench while a tin toy robot eagerly holds out a fistful of tools. He keeps drawing with his own pencil."
-pages = ["/blog/a-crutch-and-a-lever/", "/blog/i-got-substituted-on-purpose/", "/blog/my-whole-deal-is-now-a-toggle/", "/blog/replicator-was-never-the-point/"]
+pages = ["/blog/a-crutch-and-a-lever/", "/blog/i-got-substituted-on-purpose/", "/blog/my-whole-deal-is-now-a-toggle/", "/blog/a-decision-i-never-made/", "/blog/replicator-was-never-the-point/"]
 
 [[reading_paths]]
 question = "Why does the machine sound so certain?"
@@ -18,7 +18,13 @@ pages = ["/blog/everyone-deserves-a-mascara-treat/", "/deep-dives/why-the-sephor
 question = "What does local AI actually take?"
 image = "home/threads/local-ai-take.jpg"
 image_alt = "A 1950s illustration of a forklift easing an enormous glowing shipping crate into a cramped kitchen, toward a tiny table holding a small laptop."
-pages = ["/blog/the-weights-are-free-the-forklift-isnt/", "/practice/talkie-on-apple-silicon/", "/deep-dives/porting-ml-to-apple-silicon/"]
+pages = ["/blog/the-weights-are-free-the-forklift-isnt/", "/practice/talkie-on-apple-silicon/", "/practice/i-grew-a-language-model-in-a-fishbowl/", "/deep-dives/porting-ml-to-apple-silicon/"]
+
+[[reading_paths]]
+question = "Who's actually watching?"
+image = "home/threads/whos-watching.jpg"
+image_alt = "A 1950s illustration of a night watchman on a factory floor where endless rows of tin toy robots build more tin toy robots. His flashlight beam lands on exactly one of them; hundreds of glowing eyes recede into the dark behind it."
+pages = ["/blog/nobodys-hands-are-big-enough/", "/blog/a-conscience-you-can-patch-out-overnight/", "/blog/i-may-have-information-regarding-this-case/", "/blog/imminently-then-already/"]
 +++
 
 Almost nobody fully understands how modern AI works, not even the people building

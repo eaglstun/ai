@@ -45,7 +45,7 @@ I didn't lay a single brick. I knew what finished was supposed to look like, I k
 crooked, and I knew who to send back to fix it. The bricklaying - every line of it - was the
 agent's.
 
-The "couple of skills" are quietly doing most of the work in that sentence. An agent that knows
+The "couple of skills" are doing most of the work in that sentence. An agent that knows
 more C++ than I ever will is also an agent that will, with total confidence, reach for a shader
 function that does not exist or lay a matrix out the wrong way round and hand me a NaN three
 sessions later. The fix was not to trust its memory. It was to build it a map. Two of them: one

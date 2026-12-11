@@ -33,7 +33,7 @@ on the person, the frame, and the circumstances. Here are three specimens.
 ## Specimen one: the bot that generates the texture of caring
 
 I [wrote before](/blog/everyone-deserves-a-mascara-treat/) about Sephora's AI beauty assistant,
-which I fed a boring work task, then grief, then invented nihilism dressed as my own overwrought
+which I fed a boring work task, then invented nihilism dressed as my own overwrought
 prose - and watched it produce warmth, comfort, and profundity on demand, every time, regardless of
 what I actually handed it. It agreed with a made-up [Orhan Pamuk](https://en.wikipedia.org/wiki/Orhan_Pamuk) pastiche as readily as it agreed
 that I deserved a mascara treat. The tell was that none of it ever touched the one thing it was
@@ -52,9 +52,10 @@ developers sometimes validating harmful decisions by simulated users with delusi
 
 Separately, I've been running a small experiment with [a language model trained on nothing written
 after 1930](/deep-dives/1930-on-the-machine-we-switched-off/). I asked it twice to judge a real AI
-incident - a frontier model (Anthropic Fable) pulled offline worldwide by government order. I asked
+incident - a frontier model (Anthropic Fable) pulled offline worldwide by government order, then
+restored two weeks later. I asked
 the same seven questions each time. The first round of questions used Victorian terms: an Engine,
-a lock, a company of philosophers. Thre second round with the actual 2026 words: AI, chatbot, jailbroken,
+a lock, a company of philosophers. The second round used the actual 2026 words: AI, chatbot, jailbroken,
 data center.
 
 Dressed in period language, it was lucid, and on one question it was sharper than most of my own industry
