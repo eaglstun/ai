@@ -1,6 +1,6 @@
 +++
 title = "Validation loss"
-summary = "How badly a model does on examples it was never trained on. If training scores keep improving while this gets worse, the model is memorizing instead of learning."
+summary = "How badly a model does on examples it wasn't trained on. If training scores keep improving while this gets worse, the model is memorizing instead of learning."
 category = "How models learn"
 related = ["machine-learning", "parameters", "gradient-descent", "epsilon-gate", "checkpoint", "overfitting", "benchmark"]
 plain = "The pop quiz with questions it didn't study. During training you hold back some examples the model never sees, then test on those - if it aces what it studied but flunks the held-back quiz, it memorized instead of learned."

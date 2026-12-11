@@ -1,7 +1,7 @@
 +++
 title = "Getting Apple’s FastFrames Running on a Mac"
 date = 2026-11-27
-summary = "Apple's research team shipped FastFrames, a video model that paints one frame at a time and runs only on Linux and NVIDIA. Dragging it home to an M4 Max took a hand-rolled Metal kernel, int8 caches, a borrowed iPad, and a grey box that turned cars into planters."
+summary = "Apple's research team shipped FastFrames, a video model that paints one frame at a time and runs only on Linux and NVIDIA. Dragging it home to an M4 Max took a hand-rolled Metal kernel, int8 caches, my iPad pressed into service, and a grey box that turned cars into planters."
 description = "Porting Apple's own FastFrames video model, built for NVIDIA only, onto an M4 Max: a Metal kernel, int8 caches, an iPad."
 images = ["/og/apple-made-a-video-model-it-had-never-met-a-mac.png"]
 thumbnail = "concepts/apple-made-a-video-model-it-had-never-met-a-mac/c-clay-diorama.jpg"
@@ -259,18 +259,10 @@ the prompt. Approximate dimensions and placement alone were not sufficient in th
 
 ## Sharing inference with an iPad
 
-I also tested whether an M5 iPad Pro could share inference work with the Mac. In short bursts,
-its GPU performance was within about 10–25% of the M4 Max in the tested workload.
-
-A USB connection provided a 10-gigabit network link. The port divided the spatial workload
-between the two devices and exchanged intermediate data at each model layer. A benchmark pass
-ran about 1.4 times faster across both devices; a complete world-generation run was 1.26 times
-faster.
-
-Under sustained load, the iPad maintained full throughput for 20–27 seconds, then dropped to
-roughly half that rate. Its reported thermal state remained nominal, so that signal did not
-explain the observed slowdown. The workload split adapts by moving work back to the Mac as the
-iPad slows. Sustained performance limits the benefit of using the second device.
+I also plugged my M5 iPad Pro in over Thunderbolt 5 and used it as a second GPU for part of this work. That
+experiment outgrew the port and became its own project. The measurements, including a thermal
+slowdown the iPad never admitted to, are in
+[I Lent My iPad Half a Brain](/deep-dives/i-lent-my-ipad-half-a-brain/).
 
 ## Evaluating output quality
 

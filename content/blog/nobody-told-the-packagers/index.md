@@ -24,7 +24,7 @@ custom 0.30.x build, so I got to watch the split from both sides of the glass.
 
 <!--more-->
 
-And to be fair to both sides, as I wrote in that thread: this was never really an
+And to be fair to both sides, as I wrote in that thread: this wasn't really an
 Ollama bug in the broken-code sense, and it wasn't a brew bug either. It was a
 packaging gap. Homebrew's build command produced the main program and the MLX runner,
 but `llama-server` needed a separate build step. It never made it into the package.

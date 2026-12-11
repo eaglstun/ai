@@ -100,7 +100,7 @@ unfamiliar, it actively jams the gears, because every modern term is a slot the 
 sound it cannot cash out into meaning.
 
 Which reframes the thing I almost published. The de-evolution was the clearer view, yes, but
-only on a translated channel. The clarity was never sitting in the weights waiting to be read
+only on a translated channel. The clarity wasn't sitting in the weights waiting to be read
 off. It came from the work of carrying a 2026 problem back to a frame where a 1930 mind could
 actually hold it. Drop the translation and you drop the insight with it. The séance only works
 if you are willing to speak the dead language. Walk in shouting the living one and you just get

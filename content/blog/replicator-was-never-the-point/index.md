@@ -92,7 +92,7 @@ Four hundred years ago a particular strain of theology decided that toil itself 
 idle hands did the devil's work and a full schedule was a moral résumé. Max Weber wrote the book
 on how that belief became, without anyone voting on it, the operating system of capitalism. The jobs it was written for
 are mostly gone. The wiring is not. It's spiritual malware we never patched, still running on
-hardware it was never meant to outlive.
+hardware it wasn't meant to outlive.
 
 You can hear it every time someone lowers their voice to admit they'd love to never work again,
 like they're confessing to something. _I'd be fine not working_ comes out the way you'd say _I

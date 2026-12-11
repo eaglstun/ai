@@ -14,7 +14,7 @@ something rigid. You cannot tell them apart until somebody leans. Lean one way a
 holds you up. It takes weight off a thing that's broken so it can heal, or off a thing that's
 perfectly fine so it can slowly forget how to carry itself. Put a fulcrum under it and lean the
 other way and the same stick multiplies a force you're already putting in: you push a little, the
-world moves a lot. Same stick. Opposite physics. The difference was never in the wood.
+world moves a lot. Same stick. Opposite physics. The difference isn't the wood.
 
 That's the distinction I care about in how people use AI, so let me make it annoying and
 specific.
