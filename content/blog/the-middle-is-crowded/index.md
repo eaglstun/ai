@@ -2,6 +2,7 @@
 title = "The Middle Is Crowded"
 date = 2026-11-23
 summary = "A fluent first draft can sound like nobody in particular. Getting somewhere worth going starts with your own examples, specific objections, and the willingness to keep an awkward sentence that means something."
+images = ["/og/the-middle-is-crowded.png"]
 description = "The chatbot can supply the sentences. You still have to decide which ones deserve to stay."
 tags = ["writing", "creativity", "prompt-engineering"]
 semantic_id = "v2:uOEr26gcroixUtyggsR_WaOba2-xfla1"

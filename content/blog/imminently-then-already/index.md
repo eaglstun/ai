@@ -1,7 +1,7 @@
 +++
 title = "Imminently, Then Already"
 date = 2026-11-12
-description = "Anthropic's IPO filing changed one sentence in eight days: from \"may imminently meet\" its AI-acceleration line to \"have met.\""
+description = "Anthropic's IPO filing changed one sentence in eight days, from \"may imminently meet\" its acceleration line to \"have met.\""
 summary = "Eight days apart, two versions of the same IPO filing. In the first, Anthropic might \"imminently\" cross the line its own safety policy draws around self-accelerating AI. In the second, it has. The call was right. Where it got made, and what else changed in the same draft, is the part worth reading."
 images = ["/og/imminently-then-already.png"]
 tags = ["ai-safety", "alignment"]

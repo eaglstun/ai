@@ -1,6 +1,8 @@
 +++
 title = "Colophon"
 summary = "How this site is put together - and what it deliberately doesn't do behind your back."
+description = "How this site is built, and what it won't do behind your back: zero cookies, zero analytics, zero third parties."
+images = ["/og/colophon.png"]
 tags = ["hugo", "static-sites"]
 semantic_id = "v2:1-wjwCCV5Z-G1UVjAvAfObrLzaNxYJF7"
 related_by_meaning = ["/blog/a-crutch-and-a-lever/", "/search/", "/blog/my-whole-deal-is-now-a-toggle/", "/glossary/embeddings/"]

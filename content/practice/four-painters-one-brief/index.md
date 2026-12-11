@@ -1,7 +1,7 @@
 +++
 title = "Four Painters, One Brief"
 date = 2026-07-03
-description = "Every post on this site gets four concept images from four different AI image engines. The workflow, the styles, and the rules."
+description = "Every post here gets four concept images from four different AI image engines. The workflow, the styles, and the rules."
 images = ["/og/four-painters-one-brief.png"]
 summary = "Every post on this site now gets four concept images: same one-line brief, four different engines, four different styles, assembled into a contact sheet that argues with itself. The whole workflow is a manifest, a hundred-line script, and a review that happens on my phone. Here's how it works, what it costs, and the two rules that make the images usable instead of decorative."
 tags = ["image-generation", "tooling"]
